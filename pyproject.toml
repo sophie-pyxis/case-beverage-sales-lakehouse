@@ -76,6 +76,8 @@ beverage_lakehouse = ["contracts/*.yml", "sql/*.sql", "sql/questions/*.sql"]
 [tool.pytest.ini_options]
 # Keeps pytest out of the generated folders.
 testpaths = ["tests"]
+# The tools are scripts and not a package, so the tests find them through this list.
+pythonpath = ["tools", "tests"]
 # A short report that always names the reason of a skipped test.
 addopts = "-rs"
 
