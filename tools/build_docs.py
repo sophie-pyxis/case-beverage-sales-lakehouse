@@ -473,7 +473,7 @@ def choose() -> Figure:
     # The next step.
     f.box("delta", 490, 130, 250, 76, "app", "Delta MERGE", "same files, more code", icon="layers")
     # The last step.
-    f.box("spark", 40, 246, 300, 76, "external", "Spark on a cluster", "reads the same Delta tables", icon="cloud")
+    f.box("spark", 40, 246, 300, 76, "external", "Spark on a cluster", "reads the open Delta format", icon="cloud")
     # Most projects end here.
     f.arrow("fits", "duck", "yes", out="right", into="left")
     # The window is too short.

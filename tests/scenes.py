@@ -101,9 +101,9 @@ def winners(lake: Lake) -> int:
             publish(lake, base, f"2025-08-{number:02d}", {"fct_sales": number})
         # The storage refused this one.
         except ReleaseConflict:
-            # A loser.
+            # The old pointer or that of the winner stays.
             return False
-        # A winner.
+        # This rival moved the pointer.
         return True
 
     # Four threads, so the requests really overlap.

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 524" width="760" role="img" aria-labelledby="rows-t rows-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
-<title id="rows-t">All 20,100 rows have exactly one destination</title>
-<desc id="rows-d">Rows of the file are judged and end as valid, quarantined or duplicate; the four counts agree.</desc>
+<title id="rows-t">Todas as 20.100 linhas têm exatamente um destino</title>
+<desc id="rows-d">As linhas do arquivo são julgadas e terminam como válidas, em quarentena ou duplicadas; as quatro contagens batem.</desc>
 <style>
 .wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
 .breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
@@ -10,7 +10,7 @@
 @media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
 </style>
 <rect width="760" height="524" rx="18" fill="#0b0d0e"/>
-<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">All 20,100 rows have exactly one destination</text>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">Todas as 20.100 linhas têm exatamente um destino</text>
 <g transform="translate(0 54)">
 <path d="M380 72L380 120" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
 <path d="M0 0L-10 -5L-10 5z" transform="translate(380 120) rotate(90)" fill="#a9bdd3"/>
@@ -32,52 +32,52 @@
 <rect x="280" y="6" width="200" height="66" rx="12" fill="#fb923c" fill-opacity="0.13" stroke="#fb923c" stroke-width="1.4"/>
 <rect x="286" y="16" width="4" height="46" rx="2" fill="#fb923c"/>
 </g>
-<text x="300" y="35" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">20,100 lines</text>
-<text x="300" y="54" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">counted in the file</text>
+<text x="300" y="35" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">20.100 linhas</text>
+<text x="300" y="54" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">contadas no arquivo</text>
 <path transform="translate(449 16) scale(.85)" d="M5 2h10l4 4v16H5zM15 2v4h4M8 11h8M8 15h8M8 19h5" fill="none" stroke="#fb923c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <g class="wave" style="animation-delay:0.9s">
 <rect x="280" y="120" width="200" height="66" rx="12" fill="#14181b"/>
 <rect x="280" y="120" width="200" height="66" rx="12" fill="#38bdf8" fill-opacity="0.13" stroke="#38bdf8" stroke-width="1.4"/>
 <rect x="286" y="130" width="4" height="46" rx="2" fill="#38bdf8"/>
 </g>
-<text x="300" y="149" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">20,100 rows</text>
-<text x="300" y="168" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">counted in bronze</text>
+<text x="300" y="149" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">20.100 linhas</text>
+<text x="300" y="168" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">contadas no bronze</text>
 <path transform="translate(449 130) scale(.85)" d="M4 6c0-4 16-4 16 0s-16 4-16 0v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <g class="wave" style="animation-delay:1.35s">
 <rect x="280" y="234" width="200" height="66" rx="12" fill="#14181b"/>
 <rect x="280" y="234" width="200" height="66" rx="12" fill="#bef264" fill-opacity="0.13" stroke="#bef264" stroke-width="1.4"/>
 <rect x="286" y="244" width="4" height="46" rx="2" fill="#bef264"/>
 </g>
-<text x="300" y="263" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Judge each row</text>
-<text x="300" y="282" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">contract, then copies</text>
+<text x="300" y="263" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Julgar cada linha</text>
+<text x="300" y="282" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">contrato, depois cópias</text>
 <path transform="translate(449 244) scale(.85)" d="M12 2l8 3v6c0 6-4 9-8 11-4-2-8-5-8-11V5zM8 12l3 3 5-6" fill="none" stroke="#bef264" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <g class="wave" style="animation-delay:1.8s">
 <rect x="20" y="344" width="210" height="70" rx="12" fill="#14181b"/>
 <rect x="20" y="344" width="210" height="70" rx="12" fill="#f87171" fill-opacity="0.13" stroke="#f87171" stroke-width="1.4"/>
 <rect x="26" y="354" width="4" height="50" rx="2" fill="#f87171"/>
 </g>
-<text x="40" y="375" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">100 in quarantine</text>
-<text x="40" y="394" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">with every reason</text>
+<text x="40" y="375" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">100 em quarentena</text>
+<text x="40" y="394" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">com todos os motivos</text>
 <path transform="translate(199 354) scale(.85)" d="M12 3l10 18H2zM12 10v5M12 18h.01" fill="none" stroke="#f87171" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <g class="wave" style="animation-delay:2.25s">
 <rect x="275" y="344" width="210" height="70" rx="12" fill="#14181b"/>
 <rect x="275" y="344" width="210" height="70" rx="12" fill="#facc15" fill-opacity="0.13" stroke="#facc15" stroke-width="1.4"/>
 <rect x="281" y="354" width="4" height="50" rx="2" fill="#facc15"/>
 </g>
-<text x="295" y="375" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">19,900 valid</text>
-<text x="295" y="394" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">one row per sale</text>
+<text x="295" y="375" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">19.900 válidas</text>
+<text x="295" y="394" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">uma linha por venda</text>
 <path transform="translate(454 354) scale(.85)" d="M4 13l5 5L20 6" fill="none" stroke="#facc15" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <g class="wave" style="animation-delay:2.7s">
 <rect x="530" y="344" width="210" height="70" rx="12" fill="#14181b"/>
 <rect x="530" y="344" width="210" height="70" rx="12" fill="#c084fc" fill-opacity="0.13" stroke="#c084fc" stroke-width="1.4"/>
 <rect x="536" y="354" width="4" height="50" rx="2" fill="#c084fc"/>
 </g>
-<text x="550" y="375" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">100 duplicates</text>
-<text x="550" y="394" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">with the line that stayed</text>
+<text x="550" y="375" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">100 duplicatas</text>
+<text x="550" y="394" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">com a linha que ficou</text>
 <path transform="translate(709 354) scale(.85)" d="M12 3l9 5-9 5-9-5zM3 12l9 5 9-5M3 16l9 5 9-5" fill="none" stroke="#c084fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="387" y="86" width="98.06" height="20" rx="6" fill="#0b0d0e"/>
-<text x="436.03" y="100.5" font-size="13" fill="#f2f4f3" text-anchor="middle">must be equal</text>
+<rect x="387" y="86" width="117.95" height="20" rx="6" fill="#0b0d0e"/>
+<text x="445.975" y="100.5" font-size="13" fill="#f2f4f3" text-anchor="middle">têm de ser iguais</text>
 </g>
 <line x1="20" y1="488" x2="740" y2="488" stroke="#2a3036"/>
-<text x="20" y="508" font-size="13" fill="#b9c3ca">Data flow. Each number is counted in its own table; none is found by subtraction.</text>
+<text x="20" y="508" font-size="13" fill="#b9c3ca">Fluxo de dados. Cada número é contado na sua própria tabela; nenhum sai de uma subtração.</text>
 </svg>

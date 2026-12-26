@@ -71,8 +71,8 @@ def test_the_same_promises_hold_on_object_storage(name: str, tmp_path: Path) -> 
             with pytest.raises(ReleaseConflict):
                 # Built on the empty lake.
                 publish(lake, base, DAY2, {"fct_sales": 0})
-            # Three rounds with four rivals over HTTP.
-            assert [winners(Lake(f"{lake.root}/rivals", lake.options)) for _ in range(3)] == [1] * 3
+            # One round with four rivals over HTTP; the folder test plays ten.
+            assert winners(Lake(f"{lake.root}/rivals", lake.options)) == 1
             # The repaired batch replaces the refused one.
             write_batch(tmp_path / DAY2, many(10, 100))
             # Release 2.

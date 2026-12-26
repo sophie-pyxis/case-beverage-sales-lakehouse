@@ -101,7 +101,7 @@ footer { margin-block: 5rem 3rem; color: var(--soft); border-top: 1px solid var(
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 </style></head><body>
 <a class="skip" href="#summary">Skip to the content</a><div class="progress" aria-hidden="true"></div>
-<nav aria-label="Sections"><a href="#summary">Summary</a><a href="#design">How it works</a><a href="#simulator">Break a batch and watch the report</a><a href="#code">The code, line by line</a><a href="#results">Results</a><a href="#decisions">Decisions</a><a href="#limits">Limits</a><a id="language" href="pt/" hreflang="pt-BR" lang="pt-BR">Português</a><button type="button" id="motion" data-stop="Stop motion" data-start="Start motion" aria-pressed="false">Stop motion</button></nav>
+<nav aria-label="Sections"><a href="#summary">Summary</a><a href="#design">How it works</a><a href="#simulator">Break a batch and watch the report</a><a href="#code">The code, line by line</a><a href="#results">Results</a><a href="#decisions">Decisions</a><a href="#limits">Limits</a><a id="language" href="pt/index.html" hreflang="pt-BR" lang="pt-BR">Português</a><button type="button" id="motion" data-stop="Stop motion" data-start="Start motion" aria-pressed="false">Stop motion</button></nav>
 <header><h1>Beverage sales lakehouse</h1><p>A sales report is wrong most quietly when a load is half finished or when a check runs too late. Here every load is written out of sight, audited, and published in one step. A reader sees the whole new release or the whole old one, and every row has one known destination.</p><a href="https://github.com/sophie-pyxis/case-beverage-sales-lakehouse">Open the repository</a><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 476" width="760" role="img" aria-labelledby="hero-t hero-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
 <title id="hero-t">Every bottle has one lane, and the lake receives only what was checked</title>
 <desc id="hero-d">At dusk, bottles on a belt pass a lit gate and leave on three lanes: gold ones float on a lake, others wait on shelves.</desc>
@@ -1041,7 +1041,7 @@ footer { margin-block: 5rem 3rem; color: var(--soft); border-top: 1px solid var(
 <rect x="46" y="256" width="4" height="56" rx="2" fill="#a1a1aa"/>
 </g>
 <text x="60" y="280" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Spark on a cluster</text>
-<text x="60" y="299" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">reads the same Delta tables</text>
+<text x="60" y="299" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">reads the open Delta format</text>
 <path transform="translate(309 256) scale(.85)" d="M7 19a4 4 0 0 1-1-8 6 6 0 0 1 12-1 4.500 4.500 0 0 1 0 9z" fill="none" stroke="#a1a1aa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="397.885" y="19" width="34.23" height="20" rx="6" fill="#0b0d0e"/>
 <text x="415" y="33.5" font-size="13" fill="#f2f4f3" text-anchor="middle">yes</text>
@@ -1057,7 +1057,18 @@ footer { margin-block: 5rem 3rem; color: var(--soft); border-top: 1px solid var(
 </svg>
 </div><figcaption>The tables are in an open format, so the engine can change without moving the data.</figcaption></figure><figure><img loading="lazy" src="img/dev/three-streams.jpeg" alt="One stream, one gate, three containers: from my article on looking at each group before trusting the total."><figcaption>One stream, one gate, three containers: from my article on looking at each group before trusting the total. <a href="https://dev.to/sophie-pyxis/qualidade-de-dados-amostre-os-casos-que-o-numero-global-pode-esconder-3mpc">Read the article</a></figcaption></figure></section><section id="simulator"><h2>Break a batch and watch the report</h2><!-- The simulator: the reader breaks a batch and sees what a report shows at each moment of the load. -->
 <!-- simulator.js holds the rules; tests/test_docs.py compares them with the real pipeline. -->
-<style> #lab fieldset { border: 1px solid var(--line); border-radius: .8rem; margin: 0 0 1rem; padding: .8rem 1rem; } #lab legend { padding: 0 .4rem; color: var(--soft); } #lab .pick { display: flex; gap: .6rem; align-items: baseline; margin-bottom: .5rem; } #lab .moments { display: grid; grid-template-columns: repeat(4, 1fr); gap: .4rem; margin: 1rem 0; } #lab .moments button { padding: .5rem .3rem; font-size: .9rem; line-height: 1.25; } #lab .moments button[aria-pressed="true"] { border-color: var(--mint); background: #12241d; } #lab .report { border: 1px solid var(--line); border-radius: .8rem; padding: .2rem 1rem; } #lab .report p { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .3rem; margin: .7rem 0; } #verdict { border-left: 4px solid var(--mint); padding: .2rem 0 .2rem .9rem; min-height: 6rem; } #verdict.bad { border-color: #f87171; } </style>
+<style>
+  #lab fieldset { border: 1px solid var(--line); border-radius: .8rem; margin: 0 0 1rem; padding: .8rem 1rem; }
+  #lab legend { padding: 0 .4rem; color: var(--soft); }
+  #lab .pick { display: flex; gap: .6rem; align-items: baseline; margin-bottom: .5rem; }
+  #lab .moments { display: grid; grid-template-columns: repeat(4, 1fr); gap: .4rem; margin: 1rem 0; }
+  #lab .moments button { padding: .5rem .3rem; font-size: .9rem; line-height: 1.25; }
+  #lab .moments button[aria-pressed="true"] { border-color: var(--mint); background: #12241d; }
+  #lab .report { border: 1px solid var(--line); border-radius: .8rem; padding: .2rem 1rem; }
+  #lab .report p { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .3rem; margin: .7rem 0; }
+  #verdict { border-left: 4px solid var(--mint); padding: .2rem 0 .2rem .9rem; min-height: 6rem; }
+  #verdict.bad { border-color: #f87171; }
+</style>
 <p>Yesterday's release holds 100 sales of June, 10.00 each. Today's file brings 1,000 new sales of July, also 10.00 each: 900 from the south and 100 from the north. Break some rows, choose how the load publishes, and walk through the moments.</p>
 <div class="panel" id="lab">
   <div>

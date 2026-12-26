@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 434" width="760" role="img" aria-labelledby="context-t context-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
-<title id="context-t">Readers never touch a load; they only follow the release</title>
-<desc id="context-d">The source team sends files, the loader publishes a release, analysts read it, the owner repairs refused rows.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 452" width="760" role="img" aria-labelledby="context-t context-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="context-t">O leitor nunca toca em uma carga; ele só segue a versão publicada</title>
+<desc id="context-d">O time da fonte envia arquivos, a carga publica uma versão, analistas a leem e o dono da fonte conserta as linhas recusadas.</desc>
 <style>
 .wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
 .breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
@@ -9,8 +9,8 @@
 .still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
 @media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
 </style>
-<rect width="760" height="434" rx="18" fill="#0b0d0e"/>
-<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">Readers never touch a load; they only follow the release</text>
+<rect width="760" height="452" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">O leitor nunca toca em uma carga; ele só segue a versão publicada</text>
 <g transform="translate(0 54)">
 <path d="M220 57L330 57L330 128" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
 <path d="M0 0L-10 -5L-10 5z" transform="translate(330 128) rotate(90)" fill="#a9bdd3"/>
@@ -29,50 +29,52 @@
 <rect x="20" y="20" width="200" height="74" rx="12" fill="#f472b6" fill-opacity="0.13" stroke="#f472b6" stroke-width="1.4"/>
 <rect x="26" y="30" width="4" height="54" rx="2" fill="#f472b6"/>
 </g>
-<text x="40" y="53" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Source team</text>
-<text x="40" y="72" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">sends one file per day</text>
+<text x="40" y="53" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Time da fonte</text>
+<text x="40" y="72" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">envia um arquivo por dia</text>
 <path transform="translate(189 30) scale(.85)" d="M12 4a4 4 0 1 0 .01 0M4 21c0-5 4-7 8-7s8 2 8 7" fill="none" stroke="#f472b6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <g class="wave" style="animation-delay:0.9s">
 <rect x="280" y="128" width="200" height="84" rx="12" fill="#14181b"/>
 <rect x="280" y="128" width="200" height="84" rx="12" fill="#6ee7b7" fill-opacity="0.13" stroke="#6ee7b7" stroke-width="2.6"/>
 <rect x="286" y="138" width="4" height="64" rx="2" fill="#6ee7b7"/>
 </g>
-<text x="300" y="166" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Sales lakehouse</text>
-<text x="300" y="185" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">loads, audits, publishes</text>
+<text x="300" y="156.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Lakehouse de</text>
+<text x="300" y="175.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">vendas</text>
+<text x="300" y="194.5" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">carrega, audita, publica</text>
 <path transform="translate(449 138) scale(.85)" d="M12 3l9 5-9 5-9-5zM3 12l9 5 9-5M3 16l9 5 9-5" fill="none" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <g class="wave" style="animation-delay:1.35s">
 <rect x="540" y="20" width="200" height="74" rx="12" fill="#14181b"/>
 <rect x="540" y="20" width="200" height="74" rx="12" fill="#f472b6" fill-opacity="0.13" stroke="#f472b6" stroke-width="1.4"/>
 <rect x="546" y="30" width="4" height="54" rx="2" fill="#f472b6"/>
 </g>
-<text x="560" y="53" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Analysts</text>
-<text x="560" y="72" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">read the current release</text>
+<text x="560" y="53" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Analistas</text>
+<text x="560" y="72" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">leem a versão publicada</text>
 <path transform="translate(709 30) scale(.85)" d="M3 21h18M6 21v-7M11 21V9M16 21v-9M20 21V4" fill="none" stroke="#f472b6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <g class="wave" style="animation-delay:1.8s">
 <rect x="20" y="246" width="200" height="74" rx="12" fill="#14181b"/>
 <rect x="20" y="246" width="200" height="74" rx="12" fill="#f472b6" fill-opacity="0.13" stroke="#f472b6" stroke-width="1.4"/>
 <rect x="26" y="256" width="4" height="54" rx="2" fill="#f472b6"/>
 </g>
-<text x="40" y="279" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Owner of the feed</text>
-<text x="40" y="298" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">repairs refused rows</text>
+<text x="40" y="279" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Dono da fonte</text>
+<text x="40" y="298" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">conserta linhas recusadas</text>
 <path transform="translate(189 256) scale(.85)" d="M12 2l8 3v6c0 6-4 9-8 11-4-2-8-5-8-11V5zM8 12l3 3 5-6" fill="none" stroke="#f472b6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <g class="wave" style="animation-delay:2.25s">
 <rect x="540" y="246" width="200" height="74" rx="12" fill="#14181b"/>
 <rect x="540" y="246" width="200" height="74" rx="12" fill="#f472b6" fill-opacity="0.13" stroke="#f472b6" stroke-width="1.4"/>
 <rect x="546" y="256" width="4" height="54" rx="2" fill="#f472b6"/>
 </g>
-<text x="560" y="279" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Finance</text>
-<text x="560" y="298" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">compares two releases</text>
+<text x="560" y="279" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Finanças</text>
+<text x="560" y="298" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">compara duas versões</text>
 <path transform="translate(709 256) scale(.85)" d="M12 3a9 9 0 1 0 .01 0M12 7v5l4 3" fill="none" stroke="#f472b6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="259.055" y="32" width="31.89" height="20" rx="6" fill="#0b0d0e"/>
-<text x="275" y="46.5" font-size="13" fill="#f2f4f3" text-anchor="middle">file</text>
-<rect x="456.315" y="32" width="57.37" height="20" rx="6" fill="#0b0d0e"/>
-<text x="485" y="46.5" font-size="13" fill="#f2f4f3" text-anchor="middle">release</text>
-<rect x="154.675" y="145" width="90.65" height="20" rx="6" fill="#0b0d0e"/>
-<text x="200" y="159.5" font-size="13" fill="#f2f4f3" text-anchor="middle">refused rows</text>
-<rect x="504.015" y="145" width="111.97" height="20" rx="6" fill="#0b0d0e"/>
-<text x="560" y="159.5" font-size="13" fill="#f2f4f3" text-anchor="middle">changed months</text>
+<rect x="246.315" y="32" width="57.37" height="20" rx="6" fill="#0b0d0e"/>
+<text x="275" y="46.5" font-size="13" fill="#f2f4f3" text-anchor="middle">arquivo</text>
+<rect x="458.395" y="32" width="53.21" height="20" rx="6" fill="#0b0d0e"/>
+<text x="485" y="46.5" font-size="13" fill="#f2f4f3" text-anchor="middle">versão</text>
+<rect x="141.22" y="145" width="117.56" height="20" rx="6" fill="#0b0d0e"/>
+<text x="200" y="159.5" font-size="13" fill="#f2f4f3" text-anchor="middle">linhas recusadas</text>
+<rect x="503.56" y="145" width="112.88" height="20" rx="6" fill="#0b0d0e"/>
+<text x="560" y="159.5" font-size="13" fill="#f2f4f3" text-anchor="middle">meses alterados</text>
 </g>
 <line x1="20" y1="398" x2="740" y2="398" stroke="#2a3036"/>
-<text x="20" y="418" font-size="13" fill="#b9c3ca">Context (C4 level 1). Pink is a person or a team. Mint is this project. Arrows show who gives what to whom.</text>
+<text x="20" y="418" font-size="13" fill="#b9c3ca">Contexto (C4 nível 1). Rosa é uma pessoa ou um time. Verde-menta é este projeto. As setas mostram quem entrega</text>
+<text x="20" y="436" font-size="13" fill="#b9c3ca">o quê a quem.</text>
 </svg>

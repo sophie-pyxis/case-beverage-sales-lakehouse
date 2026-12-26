@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 476" width="760" role="img" aria-labelledby="hero-t hero-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
-<title id="hero-t">Every bottle has one lane, and the lake receives only what was checked</title>
-<desc id="hero-d">At dusk, bottles on a belt pass a lit gate and leave on three lanes: gold ones float on a lake, others wait on shelves.</desc>
+<title id="hero-t">Cada garrafa tem uma faixa, e o lago só recebe o que foi conferido</title>
+<desc id="hero-d">Ao entardecer, garrafas em uma esteira passam por um portal iluminado e saem por três faixas: as douradas boiam em um lago, as outras esperam em prateleiras.</desc>
 <style>
 .wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
 .breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
@@ -10,7 +10,7 @@
 @media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
 </style>
 <rect width="760" height="476" rx="18" fill="#0b0d0e"/>
-<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">Every bottle has one lane, and the lake receives only what was checked</text>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">Cada garrafa tem uma faixa, e o lago só recebe o que foi conferido</text>
 <g transform="translate(0 54)">
 <defs><linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1026"/><stop offset=".45" stop-color="#2b2350"/><stop offset=".62" stop-color="#7c3f58"/><stop offset=".7" stop-color="#1b1c2e"/><stop offset="1" stop-color="#0b0d0e"/></linearGradient><linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e08e6d"/><stop offset=".25" stop-color="#2f6f8f"/><stop offset="1" stop-color="#0b2233"/></linearGradient><radialGradient id="light"><stop offset="0" stop-color="#6ee7b7" stop-opacity=".55"/><stop offset="1" stop-color="#6ee7b7" stop-opacity="0"/></radialGradient><clipPath id="frame"><rect x="12" width="736" height="372" rx="16"/></clipPath></defs><rect x="12" width="736" height="372" rx="16" fill="url(#dusk)"/>
 <circle class="twinkle" style="animation-delay:0.00s" cx="26" cy="10" r="1.3" fill="#fff"/>
@@ -93,5 +93,5 @@
 <g class="dot"><animateMotion dur="8s" begin="-2.8s" repeatCount="indefinite" path="M330 198C370 214 370 300 430 314H548"/><g transform="scale(0.8)"><path d="M-9 0V-24C-9 -31 -4 -32 -4 -39V-46H4V-39C4 -32 9 -31 9 -24V0Q9 3 6 3H-6Q-9 3 -9 0Z" fill="#a78bfa" fill-opacity=".72" stroke="#a78bfa" stroke-width="1.2"/><path d="M-7.500 -20H7.500V0H-7.500Z" fill="#000" fill-opacity=".22"/><rect x="-9" y="-19" width="18" height="11" fill="#f8fafc" fill-opacity=".88"/><rect x="-5" y="-50" width="10" height="5" rx="1.500" fill="#f8fafc"/><path d="M-5.500 -25V-2" stroke="#fff" stroke-opacity=".6" stroke-width="1.600" stroke-linecap="round"/></g></g><g class="dot"><animateMotion dur="8s" begin="-6.8s" repeatCount="indefinite" path="M330 198C370 214 370 300 430 314H548"/><g transform="scale(0.8)"><path d="M-9 0V-24C-9 -31 -4 -32 -4 -39V-46H4V-39C4 -32 9 -31 9 -24V0Q9 3 6 3H-6Q-9 3 -9 0Z" fill="#a78bfa" fill-opacity=".72" stroke="#a78bfa" stroke-width="1.2"/><path d="M-7.500 -20H7.500V0H-7.500Z" fill="#000" fill-opacity=".22"/><rect x="-9" y="-19" width="18" height="11" fill="#f8fafc" fill-opacity=".88"/><rect x="-5" y="-50" width="10" height="5" rx="1.500" fill="#f8fafc"/><path d="M-5.500 -25V-2" stroke="#fff" stroke-opacity=".6" stroke-width="1.600" stroke-linecap="round"/></g></g>
 </g>
 <line x1="20" y1="440" x2="740" y2="440" stroke="#2a3036"/>
-<text x="20" y="460" font-size="13" fill="#b9c3ca">Scene. Gold passed the gate, red waits with a reason, violet is a copy.</text>
+<text x="20" y="460" font-size="13" fill="#b9c3ca">Cena. Dourado passou pelo portal, vermelho espera com um motivo, violeta é cópia.</text>
 </svg>

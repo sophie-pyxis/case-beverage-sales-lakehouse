@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 534" width="760" role="img" aria-labelledby="life-t life-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
-<title id="life-t">Only one state of a batch is visible to readers</title>
-<desc id="life-d">A batch goes from landed to written, then to refused or published; a refused batch is repaired and sent again.</desc>
+<title id="life-t">Só um estado do lote é visível para os leitores</title>
+<desc id="life-d">Um lote passa de recebido a gravado e então a recusado ou publicado; o recusado é consertado e reenviado.</desc>
 <style>
 .wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
 .breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
@@ -10,7 +10,7 @@
 @media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
 </style>
 <rect width="760" height="534" rx="18" fill="#0b0d0e"/>
-<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">Only one state of a batch is visible to readers</text>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">Só um estado do lote é visível para os leitores</text>
 <g transform="translate(0 54)">
 <path d="M170 76L170 124" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
 <path d="M0 0L-10 -5L-10 5z" transform="translate(170 124) rotate(90)" fill="#a9bdd3"/>
@@ -35,62 +35,63 @@
 <rect x="60" y="6" width="220" height="70" rx="12" fill="#fb923c" fill-opacity="0.13" stroke="#fb923c" stroke-width="1.4"/>
 <rect x="66" y="16" width="4" height="50" rx="2" fill="#fb923c"/>
 </g>
-<text x="80" y="37" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Landed</text>
-<text x="80" y="56" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">a file in a folder</text>
+<text x="80" y="37" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Recebido</text>
+<text x="80" y="56" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">um arquivo na pasta</text>
 <path transform="translate(249 16) scale(.85)" d="M5 2h10l4 4v16H5zM15 2v4h4M8 11h8M8 15h8M8 19h5" fill="none" stroke="#fb923c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <g class="wave" style="animation-delay:0.9s">
 <rect x="60" y="124" width="220" height="70" rx="12" fill="#14181b"/>
 <rect x="60" y="124" width="220" height="70" rx="12" fill="#38bdf8" fill-opacity="0.13" stroke="#38bdf8" stroke-width="1.4"/>
 <rect x="66" y="134" width="4" height="50" rx="2" fill="#38bdf8"/>
 </g>
-<text x="80" y="155" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Written</text>
-<text x="80" y="174" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">new versions, no reader</text>
+<text x="80" y="155" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Gravado</text>
+<text x="80" y="174" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">versões novas, sem leitor</text>
 <path transform="translate(249 134) scale(.85)" d="M4 6c0-4 16-4 16 0s-16 4-16 0v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <g class="wave" style="animation-delay:1.35s">
 <rect x="60" y="242" width="220" height="70" rx="12" fill="#14181b"/>
 <rect x="60" y="242" width="220" height="70" rx="12" fill="#facc15" fill-opacity="0.13" stroke="#facc15" stroke-width="2.6"/>
 <rect x="66" y="252" width="4" height="50" rx="2" fill="#facc15"/>
 </g>
-<text x="80" y="273" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Published</text>
-<text x="80" y="292" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">the release points to it</text>
+<text x="80" y="273" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Publicado</text>
+<text x="80" y="292" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">a release aponta para ele</text>
 <path transform="translate(249 252) scale(.85)" d="M4 13l5 5L20 6" fill="none" stroke="#facc15" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <g class="wave" style="animation-delay:1.8s">
 <rect x="480" y="124" width="220" height="70" rx="12" fill="#14181b"/>
 <rect x="480" y="124" width="220" height="70" rx="12" fill="#f87171" fill-opacity="0.13" stroke="#f87171" stroke-width="1.4"/>
 <rect x="486" y="134" width="4" height="50" rx="2" fill="#f87171"/>
 </g>
-<text x="500" y="155" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Refused</text>
-<text x="500" y="174" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">waits for a repaired file</text>
+<text x="500" y="155" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Recusado</text>
+<text x="500" y="174" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">espera o arquivo consertado</text>
 <path transform="translate(669 134) scale(.85)" d="M12 3l10 18H2zM12 10v5M12 18h.01" fill="none" stroke="#f87171" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <g class="wave" style="animation-delay:2.25s">
 <rect x="60" y="352" width="220" height="70" rx="12" fill="#14181b"/>
 <rect x="60" y="352" width="220" height="70" rx="12" fill="#a1a1aa" fill-opacity="0.13" stroke="#a1a1aa" stroke-width="1.4"/>
 <rect x="66" y="362" width="4" height="50" rx="2" fill="#a1a1aa"/>
 </g>
-<text x="80" y="383" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Replaced</text>
-<text x="80" y="402" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">readable by its number</text>
+<text x="80" y="383" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Substituído</text>
+<text x="80" y="402" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">legível pelo número</text>
 <path transform="translate(249 362) scale(.85)" d="M12 3a9 9 0 1 0 .01 0M12 7v5l4 3" fill="none" stroke="#a1a1aa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <g class="wave" style="animation-delay:2.7s">
 <rect x="480" y="352" width="220" height="70" rx="12" fill="#14181b"/>
 <rect x="480" y="352" width="220" height="70" rx="12" fill="#a1a1aa" fill-opacity="0.13" stroke="#a1a1aa" stroke-width="1.4"/>
 <rect x="486" y="362" width="4" height="50" rx="2" fill="#a1a1aa"/>
 </g>
-<text x="500" y="383" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Deleted</text>
-<text x="500" y="402" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">after two newer releases</text>
+<text x="500" y="374.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Apagado</text>
+<text x="500" y="393.5" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">após duas versões mais</text>
+<text x="500" y="410.5" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">novas</text>
 <path transform="translate(669 362) scale(.85)" d="M12 3l9 5-9 5-9-5zM3 12l9 5 9-5M3 16l9 5 9-5" fill="none" stroke="#a1a1aa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="177" y="90" width="38.39" height="20" rx="6" fill="#0b0d0e"/>
-<text x="196.195" y="104.5" font-size="13" fill="#f2f4f3" text-anchor="middle">load</text>
-<rect x="177" y="208" width="87.92" height="20" rx="6" fill="#0b0d0e"/>
-<text x="220.96" y="222.5" font-size="13" fill="#f2f4f3" text-anchor="middle">audit agrees</text>
-<rect x="333.96" y="134" width="92.08" height="20" rx="6" fill="#0b0d0e"/>
-<text x="380" y="148.5" font-size="13" fill="#f2f4f3" text-anchor="middle">audit refuses</text>
-<rect x="392.21" y="16" width="85.58" height="20" rx="6" fill="#0b0d0e"/>
-<text x="435" y="30.5" font-size="13" fill="#f2f4f3" text-anchor="middle">repaired file</text>
-<rect x="177" y="322" width="87.92" height="20" rx="6" fill="#0b0d0e"/>
-<text x="220.96" y="336.5" font-size="13" fill="#f2f4f3" text-anchor="middle">next release</text>
-<rect x="357.1" y="362" width="45.8" height="20" rx="6" fill="#0b0d0e"/>
-<text x="380" y="376.5" font-size="13" fill="#f2f4f3" text-anchor="middle">clean</text>
+<rect x="177" y="90" width="45.8" height="20" rx="6" fill="#0b0d0e"/>
+<text x="199.9" y="104.5" font-size="13" fill="#f2f4f3" text-anchor="middle">carga</text>
+<rect x="177" y="208" width="125.88" height="20" rx="6" fill="#0b0d0e"/>
+<text x="239.94" y="222.5" font-size="13" fill="#f2f4f3" text-anchor="middle">auditoria concorda</text>
+<rect x="324.47" y="134" width="111.06" height="20" rx="6" fill="#0b0d0e"/>
+<text x="380" y="148.5" font-size="13" fill="#f2f4f3" text-anchor="middle">auditoria recusa</text>
+<rect x="370.435" y="16" width="129.13" height="20" rx="6" fill="#0b0d0e"/>
+<text x="435" y="30.5" font-size="13" fill="#f2f4f3" text-anchor="middle">arquivo consertado</text>
+<rect x="177" y="322" width="105.47" height="20" rx="6" fill="#0b0d0e"/>
+<text x="229.735" y="336.5" font-size="13" fill="#f2f4f3" text-anchor="middle">próxima versão</text>
+<rect x="349.95" y="362" width="60.1" height="20" rx="6" fill="#0b0d0e"/>
+<text x="380" y="376.5" font-size="13" fill="#f2f4f3" text-anchor="middle">limpeza</text>
 </g>
 <line x1="20" y1="498" x2="740" y2="498" stroke="#2a3036"/>
-<text x="20" y="518" font-size="13" fill="#b9c3ca">State. Boxes are states, arrows are events. Gold is visible; everything else is hidden.</text>
+<text x="20" y="518" font-size="13" fill="#b9c3ca">Estado. Caixas são estados, setas são eventos. Dourado é visível; todo o resto fica escondido.</text>
 </svg>

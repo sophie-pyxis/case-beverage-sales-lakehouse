@@ -2,7 +2,7 @@
 
 What it does: loads 20 thousand, 200 thousand and 2 million sales, and races readers against loads.
 Who calls it: `python tasks.py measure`, by hand; the numbers depend on the computer.
-What it returns: nothing; it writes docs/timings.json with the name of the computer inside.
+What it returns: nothing; it writes var/timings.json, or docs/timings.json with `--save`.
 
     sizes -> generate -> load -> read -> seconds        loads + two readers -> mixed reads counted
 """
@@ -15,6 +15,9 @@ import json
 
 # The name of the system belongs to every timing.
 import platform
+
+# sys tells whether the numbers are meant for the documents.
+import sys
 
 # The race needs two readers beside the loads.
 import threading
@@ -40,8 +43,12 @@ from beverage_lakehouse.demo import careful, direct
 # A lake in a temporary folder.
 from beverage_lakehouse.store import Lake
 
-# Beside the results of the demo, but separate, because these change on every run.
-TARGET = Path(__file__).resolve().parents[1] / "docs" / "timings.json"
+# The repository is the folder above tools/.
+ROOT = Path(__file__).resolve().parents[1]
+# The numbers of the documents; only `--save` changes them, because README and page must follow.
+SAVED = ROOT / "docs" / "timings.json"
+# Everybody else gets a file that Git ignores.
+SCRATCH = ROOT / "var" / "timings.json"
 # The normal size, ten times as much, and a hundred times as much.
 SIZES = (20_000, 200_000, 2_000_000)
 
@@ -152,10 +159,14 @@ def main() -> None:
             # Two counters per reader.
             "race": race(folder),
         }
+    # A normal run must not make the documents wrong.
+    target = SAVED if "--save" in sys.argv else SCRATCH
+    # The folder var may not exist yet.
+    target.parent.mkdir(exist_ok=True)
     # The same form as results.json.
-    TARGET.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8", newline="\n")
+    target.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8", newline="\n")
     # The person who ran it wants to see the numbers.
-    print(TARGET.read_text(encoding="utf-8"))
+    print(target.read_text(encoding="utf-8"))
 
 
 # Runs only as a program, never on import.
