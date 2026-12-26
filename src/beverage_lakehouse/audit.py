@@ -28,7 +28,16 @@ from .store import Lake
 # All checks that compare tables.
 AUDIT = Path(__file__).with_name("sql") / "audit.sql"
 # Each dimension and the key that the fact uses to find it.
-DIMENSIONS = {"dim_date": "date_key", "dim_product": "product_key", "dim_channel": "channel_key", "dim_region": "region_key"}
+DIMENSIONS = {
+    # The calendar, joined by a whole number.
+    "dim_date": "date_key",
+    # Products, joined by the hash of the code.
+    "dim_product": "product_key",
+    # Channels, the dimension most likely to miss a new name.
+    "dim_channel": "channel_key",
+    # Regions, joined by the hash of the name.
+    "dim_region": "region_key",
+}
 
 
 # A named error, so an alert can say "refused by the audit" and not "the job crashed".
@@ -44,6 +53,7 @@ class Check:
     # What must be true, in words.
     name: str
     # The verdict.
+    # False stops the release.
     passed: bool
     # The numbers, so nobody has to run the query again.
     detail: str

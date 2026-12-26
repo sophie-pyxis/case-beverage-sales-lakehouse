@@ -1,0 +1,260 @@
+{
+  "broken": {
+    "after_alarm": {
+      "careful": {
+        "fact": "1225728.66",
+        "summary": "1225728.66"
+      },
+      "direct": {
+        "fact": "1529274.20",
+        "summary": "1529274.20"
+      }
+    },
+    "moments": [
+      {
+        "after": "bronze_sales",
+        "careful": {
+          "fact": "1225728.66",
+          "summary": "1225728.66"
+        },
+        "direct": {
+          "fact": "1225728.66",
+          "summary": "1225728.66"
+        }
+      },
+      {
+        "after": "bronze_channels",
+        "careful": {
+          "fact": "1225728.66",
+          "summary": "1225728.66"
+        },
+        "direct": {
+          "fact": "1225728.66",
+          "summary": "1225728.66"
+        }
+      },
+      {
+        "after": "silver_sales",
+        "careful": {
+          "fact": "1225728.66",
+          "summary": "1225728.66"
+        },
+        "direct": {
+          "fact": "1225728.66",
+          "summary": "1225728.66"
+        }
+      },
+      {
+        "after": "silver_quarantine",
+        "careful": {
+          "fact": "1225728.66",
+          "summary": "1225728.66"
+        },
+        "direct": {
+          "fact": "1225728.66",
+          "summary": "1225728.66"
+        }
+      },
+      {
+        "after": "silver_duplicates",
+        "careful": {
+          "fact": "1225728.66",
+          "summary": "1225728.66"
+        },
+        "direct": {
+          "fact": "1225728.66",
+          "summary": "1225728.66"
+        }
+      },
+      {
+        "after": "silver_channels",
+        "careful": {
+          "fact": "1225728.66",
+          "summary": "1225728.66"
+        },
+        "direct": {
+          "fact": "1225728.66",
+          "summary": "1225728.66"
+        }
+      },
+      {
+        "after": "dim_date",
+        "careful": {
+          "fact": "1225728.66",
+          "summary": "1225728.66"
+        },
+        "direct": {
+          "fact": "1225728.66",
+          "summary": "1225728.66"
+        }
+      },
+      {
+        "after": "dim_product",
+        "careful": {
+          "fact": "1225728.66",
+          "summary": "1225728.66"
+        },
+        "direct": {
+          "fact": "1225728.66",
+          "summary": "1225728.66"
+        }
+      },
+      {
+        "after": "dim_channel",
+        "careful": {
+          "fact": "1225728.66",
+          "summary": "1225728.66"
+        },
+        "direct": {
+          "fact": "1225728.66",
+          "summary": "1225728.66"
+        }
+      },
+      {
+        "after": "dim_region",
+        "careful": {
+          "fact": "1225728.66",
+          "summary": "1225728.66"
+        },
+        "direct": {
+          "fact": "1225728.66",
+          "summary": "1225728.66"
+        }
+      },
+      {
+        "after": "fct_sales",
+        "careful": {
+          "fact": "1225728.66",
+          "summary": "1225728.66"
+        },
+        "direct": {
+          "fact": "1529274.20",
+          "summary": "1225728.66"
+        }
+      },
+      {
+        "after": "agg_sales_month",
+        "careful": {
+          "fact": "1225728.66",
+          "summary": "1225728.66"
+        },
+        "direct": {
+          "fact": "1529274.20",
+          "summary": "1529274.20"
+        }
+      }
+    ],
+    "refusal": "sales refused, tell sales-operations: no group hides behind the total (north: 80 of 603 rows, limit 10%)"
+  },
+  "first": {
+    "checks": 12,
+    "details": {
+      "amounts agree": "silver 1225728.66, fact 1225728.66, summary 1225728.66",
+      "dim_channel is complete and unique": "0 sales without a row, 0 repeated keys",
+      "dim_date is complete and unique": "0 sales without a row, 0 repeated keys",
+      "dim_product is complete and unique": "0 sales without a row, 0 repeated keys",
+      "dim_region is complete and unique": "0 sales without a row, 0 repeated keys",
+      "every line of the file reached bronze": "20100 in the file, 20100 in bronze",
+      "every row has exactly one destination": "20100 = 19900 valid + 100 quarantined + 100 duplicates",
+      "no group hides behind the total": "north: 13 of 2390 rows, limit 10%",
+      "one row per sale": "19900 rows, 19900 sales",
+      "refused rows are under the limit": "100 of 20100 rows, limit 2%",
+      "the channel reference agrees with itself": "0 channels with two groups",
+      "the release holds the expected batches": "1 batches"
+    },
+    "totals": {
+      "fact": "1225728.66",
+      "summary": "1225728.66"
+    }
+  },
+  "restated": [
+    [
+      "2025-01",
+      "207464.47",
+      "206811.44",
+      "-653.03"
+    ],
+    [
+      "2025-02",
+      "188822.92",
+      "188659.82",
+      "-163.10"
+    ],
+    [
+      "2025-03",
+      "216136.33",
+      "215468.85",
+      "-667.48"
+    ],
+    [
+      "2025-04",
+      "204071.86",
+      "209969.74",
+      "5897.88"
+    ],
+    [
+      "2025-05",
+      "212315.56",
+      "220600.76",
+      "8285.20"
+    ],
+    [
+      "2025-06",
+      "196917.52",
+      "203538.31",
+      "6620.79"
+    ],
+    [
+      "2025-07",
+      "0.00",
+      "289494.61",
+      "289494.61"
+    ]
+  ],
+  "second": {
+    "duplicates": {
+      "replaced by another version": 51,
+      "same content": 99
+    },
+    "rows": {
+      "agg_sales_month": 479,
+      "bronze_channels": 14,
+      "bronze_sales": 25150,
+      "dim_channel": 8,
+      "dim_date": 183,
+      "dim_product": 5,
+      "dim_region": 5,
+      "fct_sales": 24900,
+      "silver_channels": 7,
+      "silver_duplicates": 150,
+      "silver_quarantine": 100,
+      "silver_sales": 24900
+    },
+    "same_after_rerun": true,
+    "totals": {
+      "fact": "1534543.53",
+      "summary": "1534543.53"
+    }
+  },
+  "truth": {
+    "broken": {
+      "corrections": 50,
+      "invalid": 80,
+      "late": 300,
+      "rows": 5050
+    },
+    "first": {
+      "duplicates": 100,
+      "invalid": 100,
+      "returns": 100,
+      "rows": 20100,
+      "unknown_channel": 100
+    },
+    "repaired": {
+      "corrections": 50,
+      "invalid": 0,
+      "late": 300,
+      "rows": 5050
+    }
+  }
+}

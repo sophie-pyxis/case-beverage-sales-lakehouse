@@ -54,25 +54,29 @@ def current(lake: Lake, number: int | None = None) -> Release:
     table = lake.open(POINTER, number)
     # A lake without a pointer table is a lake where nobody has loaded anything.
     if table is None:
-        # Number 0 is the same answer that an empty pointer table gives.
+        # Number 0 is the same answer that a pointer table without a release gives.
         return Release(0, "", {})
     # A throw-away connection keeps the pointer away from the tables of the caller.
     with duckdb.connect() as connection:
         # The version is fixed here, so a new release cannot change the answer half way.
         lake.read(connection, POINTER, table.version())
-        # One row per table.
-        rows = connection.execute(f"select table_name, version, batch_id from {POINTER}").fetchall()
-    # All rows carry the same batch; the empty first version has no rows.
+        # One row per table; the first version of the pointer holds only a mark, which is no table.
+        query = f"select table_name, version, batch_id from {POINTER} where version >= 0"
+        # Three values per pointer.
+        rows = connection.execute(query).fetchall()
+    # All rows carry the same batch; before the first release there are no rows.
     return Release(table.version(), rows[0][2] if rows else "", {name: version for name, version, _ in rows})
 
 
 # A load remembers this release and may publish only if it is still the newest one.
 def begin(lake: Lake) -> Release:
     """Make sure that the pointer table exists, and return the release a load starts from."""
-    # An empty version 0 gives even the first two rivals something to compete for.
+    # Delta notices a rival only when both replace the same file, so version 0 needs a row and not only columns.
     with duckdb.connect() as connection:
         # The table lives only until it is copied into the lake.
         connection.execute(f"create table pointers ({COLUMNS})")
+        # Version -1 marks a row that points to nothing.
+        connection.execute("insert into pointers values ('nothing published', -1, '')")
         # An existing pointer table is left as it is.
         lake.create(POINTER, connection.table("pointers"))
     # The number is what publish() compares later.
@@ -131,5 +135,5 @@ def clean(lake: Lake, keep: int = 2, retention_hours: int = 168) -> int:
         files = table.vacuum(retention_hours, dry_run=False, enforce_retention_duration=False, keep_versions=pinned)
         # Count what is really gone.
         deleted += len(files)
-    # Useful in a log: a sudden high number deserves a look.
+    # Files of a refused load stay until the next load has replaced them, so zero is a normal answer.
     return deleted

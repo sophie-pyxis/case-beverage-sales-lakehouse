@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 234" width="760" role="img" aria-labelledby="volume-t volume-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="volume-t">100 times the rows cost 26 times the seconds</title>
+<desc id="volume-d">Load time grows more slowly than the number of rows between twenty thousand and two million.</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="234" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">100 times the rows cost 26 times the seconds</text>
+<g transform="translate(0 54)">
+<text x="20" y="30" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">20,100 rows</text>
+<rect class="breathe" x="220" y="14" width="16.7616" height="22" rx="5" fill="#38bdf8" fill-opacity="0.85"/>
+<text x="244.762" y="30" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">0.26 s</text>
+<text x="20" y="64" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">201,000 rows</text>
+<rect class="breathe" x="220" y="48" width="62.5337" height="22" rx="5" fill="#38bdf8" fill-opacity="0.85"/>
+<text x="290.534" y="64" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">0.97 s</text>
+<text x="20" y="98" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">2,010,000 rows</text>
+<rect class="breathe" x="220" y="82" width="430" height="22" rx="5" fill="#38bdf8" fill-opacity="0.85"/>
+<text x="658" y="98" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">6.67 s</text>
+</g>
+<line x1="20" y1="198" x2="740" y2="198" stroke="#2a3036"/>
+<text x="20" y="218" font-size="13" fill="#b9c3ca">Chart of results. Seconds for one complete load, on this computer: Darwin arm64, Python 3.15.2.</text>
+</svg>

@@ -57,7 +57,7 @@ union all select 'one row per sale', (select count(*) = count(distinct sale_line
 -- Check 5: the same money in three tables, summed three times.
 union all select 'amounts agree', s.total is not distinct from f.total and f.total is not distinct from a.total,
   -- IS NOT DISTINCT FROM treats two empty totals as equal, where = would give no answer.
-  format('silver {}, fact {}, summary {}', s.total, f.total, a.total)
+  format('silver {}, fact {}, summary {}', coalesce(s.total, 0), coalesce(f.total, 0), coalesce(a.total, 0))
   -- One total per table.
   from (select sum(amount) as total from silver_sales) s, (select sum(amount) as total from fct_sales) f,
     -- The summary passed through four joins, so it is the most likely to differ.

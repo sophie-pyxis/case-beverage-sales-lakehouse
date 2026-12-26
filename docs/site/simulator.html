@@ -1,0 +1,49 @@
+<!-- The simulator: the reader breaks a batch and sees what a report shows at each moment of the load. -->
+<!-- simulator.js holds the rules; tests/test_docs.py compares them with the real pipeline. -->
+<style>
+  #lab fieldset { border: 1px solid var(--line); border-radius: .8rem; margin: 0 0 1rem; padding: .8rem 1rem; }
+  #lab legend { padding: 0 .4rem; color: var(--soft); }
+  #lab .pick { display: flex; gap: .6rem; align-items: baseline; margin-bottom: .5rem; }
+  #lab .moments { display: grid; grid-template-columns: repeat(4, 1fr); gap: .4rem; margin: 1rem 0; }
+  #lab .moments button { padding: .5rem .3rem; font-size: .9rem; line-height: 1.25; }
+  #lab .moments button[aria-pressed="true"] { border-color: var(--mint); background: #12241d; }
+  #lab .report { border: 1px solid var(--line); border-radius: .8rem; padding: .2rem 1rem; }
+  #lab .report p { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .3rem; margin: .7rem 0; }
+  #verdict { border-left: 4px solid var(--mint); padding: .2rem 0 .2rem .9rem; min-height: 6rem; }
+  #verdict.bad { border-color: #f87171; }
+</style>
+<p>Yesterday's release holds 100 sales of June, 10.00 each. Today's file brings 1,000 new sales of July, also 10.00 each:
+  900 from the south and 100 from the north. Break some rows, choose how the load publishes, and walk through the moments.</p>
+<div class="panel" id="lab">
+  <div>
+    <label>Rows sent twice: <output id="duplicates-value"></output>
+      <input type="range" id="duplicates" min="0" max="50" value="10"></label>
+    <label>Rows without an amount: <output id="missing-value"></output>
+      <input type="range" id="missing" min="0" max="50" value="12"></label>
+    <label class="pick"><input type="checkbox" id="north" checked> <span>All of them come from the north</span></label>
+    <label>Rows with a negative price (returns): <output id="returns-value"></output>
+      <input type="range" id="returns" min="0" max="50" value="5"></label>
+    <label>Late sales that belong to June: <output id="late-value"></output>
+      <input type="range" id="late" min="0" max="50" value="8"></label>
+    <label class="pick"><input type="checkbox" id="crash"> <span>The job dies after writing the sales table</span></label>
+  </div>
+  <div>
+    <fieldset>
+      <legend>How does the load publish?</legend>
+      <label class="pick"><input type="radio" name="flow" value="direct" checked> <span>Publish, then check</span></label>
+      <label class="pick"><input type="radio" name="flow" value="careful"> <span>Write, audit, publish</span></label>
+    </fieldset>
+    <div class="moments" id="moments" role="group" aria-label="Moment of the load">
+      <button type="button">Before the load</button>
+      <button type="button">Sales table written</button>
+      <button type="button">Monthly summary written</button>
+      <button type="button">Load finished</button>
+    </div>
+    <div class="report" role="group" aria-label="What a report shows at this moment">
+      <p><span>Net sales by the sales table</span> <output id="fact"></output></p>
+      <p><span>Net sales by the monthly summary</span> <output id="summary"></output></p>
+      <p><span>June in the monthly summary</span> <output id="june"></output></p>
+    </div>
+    <p id="verdict" role="status" aria-live="polite"></p>
+  </div>
+</div>

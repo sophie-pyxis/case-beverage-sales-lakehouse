@@ -33,8 +33,8 @@ DEFAULT = Path(__file__).with_name("contracts") / "sales.yml"
 
 # Each type has a strict pattern, because a cast alone would turn "2025" into 1 January 2025.
 TYPES: dict[str, str] = {
-    # Any text is accepted once the spaces around it are gone.
-    "string": ".+",
+    # Any text, also with a line break inside, which (?s) allows; empty text was removed before.
+    "string": "(?s).+",
     # A full ISO 8601 date; a year or a month alone is not a day.
     "date": "[0-9]{4}-[0-9]{2}-[0-9]{2}",
     # At most two decimals: rounding a third one would change money in silence.

@@ -11,6 +11,9 @@ What it returns: a write returns the version it created; a read fills a table in
 # Lets annotations use modern syntax on every supported version.
 from __future__ import annotations
 
+# The address of the Azure emulator can be moved by an environment variable.
+import os
+
 # suppress marks a failure that is expected and harmless.
 from contextlib import suppress
 
@@ -86,12 +89,18 @@ class Lake:
         if "://" not in self.root:
             # Leave before the check of the endpoint.
             return
-        # Without an explicit endpoint the client would call the real service.
-        host = urlsplit(self.options.get("endpoint", "")).hostname
+        # Azurite is chosen by a switch; its address can be moved only by this variable.
+        if self.options.get("azure_storage_use_emulator") == "true":
+            # Without the variable the storage library uses this computer.
+            endpoint = os.environ.get("AZURITE_BLOB_STORAGE_URL", "http://127.0.0.1")
+        # Everything else must name its endpoint, or the client would call the real service.
+        else:
+            # A missing endpoint gives an empty text, which has no host.
+            endpoint = self.options.get("AWS_ENDPOINT_URL", "")
         # Only an emulator on this computer may answer.
-        if host not in LOCAL_HOSTS:
+        if urlsplit(endpoint).hostname not in LOCAL_HOSTS:
             # The message says what to change, and does not print the options.
-            raise LakeError(f"{self.root}: only a local emulator is allowed, but the endpoint host is {host!r}")
+            raise LakeError(f"{self.root}: only a local emulator is allowed, but the endpoint is {endpoint!r}")
 
     # One place joins the root and the name, so no module builds a path by hand.
     def uri(self, name: str) -> str:
@@ -112,7 +121,18 @@ class Lake:
             return None
 
     # Every write in the project goes through here, so a test can break any of them.
-    def write(self, name: str, rows: duckdb.DuckDBPyRelation, batch_id: str = "", base: DeltaTable | None = None) -> int:
+    def write(
+        # The lake that holds the table.
+        self,
+        # Short name, a key of TABLES or the pointer.
+        name: str,
+        # The new content, still in DuckDB.
+        rows: duckdb.DuckDBPyRelation,
+        # Without a batch the whole table is replaced.
+        batch_id: str = "",
+        # Without a base the newest version is replaced.
+        base: DeltaTable | None = None,
+    ) -> int:
         """Replace a table, or one batch of it, in one commit; return the new version."""
         # With an open table Delta notices a rival writer; an address alone creates the table.
         target = base or self.open(name) or self.uri(name)
@@ -149,8 +169,8 @@ class Lake:
             write_deltalake(self.uri(name), rows, mode="ignore", configuration=SETTINGS, storage_options=self.options)
 
     # Reading copies the rows into DuckDB, so later SQL needs no storage at all.
-    def read(self, connection: duckdb.DuckDBPyConnection, name: str, version: int) -> None:
-        """Load one version of a table into DuckDB under its short name."""
+    def read(self, connection: duckdb.DuckDBPyConnection, name: str, version: int, into: str = "") -> None:
+        """Load one version of a table into DuckDB, under its short name or another one."""
         # A version that a release points to must exist.
         table = self.open(name, version)
         # A missing one means that somebody deleted files by hand.
@@ -161,7 +181,7 @@ class Lake:
         rows = QueryBuilder().register("source", table).execute("select * from source")
         # DuckDB finds the stream through this name.
         connection.register("incoming", rows)
-        # A stream can be read only once, so the rows are stored under the short name.
-        connection.execute(f"create or replace table {name} as select * from incoming")
+        # A stream can be read only once, so the rows are stored as a table.
+        connection.execute(f"create or replace table {into or name} as select * from incoming")
         # The used stream must not be read again by mistake.
         connection.unregister("incoming")

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 504" width="760" role="img" aria-labelledby="alarm-t alarm-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="alarm-t">Same alarm, two reports: one already shows the wrong total</title>
+<desc id="alarm-d">Publish then check leaves an incomplete total in the report; write, audit, publish keeps the last good total.</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="504" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">Same alarm, two reports: one already shows the wrong total</text>
+<g transform="translate(0 54)">
+<rect x="10" y="4" width="360" height="392" rx="16" fill="#f87171" fill-opacity="0.05" stroke="#f87171" stroke-opacity="0.55" stroke-dasharray="5 5"/>
+<rect x="390" y="4" width="360" height="392" rx="16" fill="#6ee7b7" fill-opacity="0.05" stroke="#6ee7b7" stroke-opacity="0.55" stroke-dasharray="5 5"/>
+<path d="M190 116L190 164" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(190 164) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-0.00s" repeatCount="indefinite" path="M190 116L190 164"/></circle>
+<path d="M190 234L190 282" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(190 282) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-0.40s" repeatCount="indefinite" path="M190 234L190 282"/></circle>
+<path d="M570 116L570 164" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(570 164) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-0.80s" repeatCount="indefinite" path="M570 116L570 164"/></circle>
+<path d="M570 234L570 282" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(570 282) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-1.20s" repeatCount="indefinite" path="M570 234L570 282"/></circle>
+<text x="26" y="28" font-size="13.5" font-weight="700" fill="#f87171" text-anchor="start">Publish, then check</text>
+<text x="406" y="28" font-size="13.5" font-weight="700" fill="#6ee7b7" text-anchor="start">Write, audit, publish</text>
+<g class="wave" style="animation-delay:0.45s">
+<rect x="60" y="46" width="260" height="70" rx="12" fill="#14181b"/>
+<rect x="60" y="46" width="260" height="70" rx="12" fill="#c084fc" fill-opacity="0.13" stroke="#c084fc" stroke-width="1.4"/>
+<rect x="66" y="56" width="4" height="50" rx="2" fill="#c084fc"/>
+</g>
+<text x="80" y="77" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Overwrite the tables</text>
+<text x="80" y="96" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">80 sales have no amount</text>
+<g class="wave" style="animation-delay:0.9s">
+<rect x="60" y="164" width="260" height="70" rx="12" fill="#14181b"/>
+<rect x="60" y="164" width="260" height="70" rx="12" fill="#bef264" fill-opacity="0.13" stroke="#bef264" stroke-width="1.4"/>
+<rect x="66" y="174" width="4" height="50" rx="2" fill="#bef264"/>
+</g>
+<text x="80" y="195" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Check: refused</text>
+<text x="80" y="214" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">the alarm rings</text>
+<g class="wave" style="animation-delay:1.35s">
+<rect x="60" y="282" width="260" height="90" rx="12" fill="#14181b"/>
+<rect x="60" y="282" width="260" height="90" rx="12" fill="#f87171" fill-opacity="0.13" stroke="#f87171" stroke-width="1.4"/>
+<rect x="66" y="292" width="4" height="70" rx="2" fill="#f87171"/>
+</g>
+<text x="80" y="323" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">1,529,274.20</text>
+<text x="80" y="342" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">in the report, and incomplete</text>
+<path transform="translate(289 292) scale(.85)" d="M12 3l10 18H2zM12 10v5M12 18h.01" fill="none" stroke="#f87171" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:1.8s">
+<rect x="440" y="46" width="260" height="70" rx="12" fill="#14181b"/>
+<rect x="440" y="46" width="260" height="70" rx="12" fill="#c084fc" fill-opacity="0.13" stroke="#c084fc" stroke-width="1.4"/>
+<rect x="446" y="56" width="4" height="50" rx="2" fill="#c084fc"/>
+</g>
+<text x="460" y="77" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Add new versions</text>
+<text x="460" y="96" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">80 sales have no amount</text>
+<g class="wave" style="animation-delay:2.25s">
+<rect x="440" y="164" width="260" height="70" rx="12" fill="#14181b"/>
+<rect x="440" y="164" width="260" height="70" rx="12" fill="#bef264" fill-opacity="0.13" stroke="#bef264" stroke-width="1.4"/>
+<rect x="446" y="174" width="4" height="50" rx="2" fill="#bef264"/>
+</g>
+<text x="460" y="195" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Check: refused</text>
+<text x="460" y="214" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">the alarm rings</text>
+<g class="wave" style="animation-delay:2.7s">
+<rect x="440" y="282" width="260" height="90" rx="12" fill="#14181b"/>
+<rect x="440" y="282" width="260" height="90" rx="12" fill="#facc15" fill-opacity="0.13" stroke="#facc15" stroke-width="1.4"/>
+<rect x="446" y="292" width="4" height="70" rx="2" fill="#facc15"/>
+</g>
+<text x="460" y="323" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">1,225,728.66</text>
+<text x="460" y="342" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">in the report: last good release</text>
+<path transform="translate(669 292) scale(.85)" d="M4 13l5 5L20 6" fill="none" stroke="#facc15" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="197" y="248" width="58.28" height="20" rx="6" fill="#0b0d0e"/>
+<text x="226.14" y="262.5" font-size="13" fill="#f2f4f3" text-anchor="middle">too late</text>
+<rect x="577" y="248" width="92.08" height="20" rx="6" fill="#0b0d0e"/>
+<text x="623.04" y="262.5" font-size="13" fill="#f2f4f3" text-anchor="middle">pointer stays</text>
+</g>
+<line x1="20" y1="468" x2="740" y2="468" stroke="#2a3036"/>
+<text x="20" y="488" font-size="13" fill="#b9c3ca">Before and after. Follow each side from top to bottom. Both sides load the same broken file.</text>
+</svg>

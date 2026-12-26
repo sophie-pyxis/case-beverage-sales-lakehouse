@@ -13,6 +13,9 @@ from __future__ import annotations
 # Path finds the SQL files inside the installed package.
 from pathlib import Path
 
+# Any is the honest type of a value that comes out of SQL.
+from typing import Any
+
 # The engine that answers the questions.
 import duckdb
 
@@ -24,6 +27,8 @@ from .store import Lake, LakeError
 
 # The questions travel inside the package, so a normal install can answer them.
 QUESTIONS = Path(__file__).with_name("sql") / "questions"
+# The comparison of two releases needs a table that no single release has, so it is kept apart.
+RESTATED = QUESTIONS.parent / "restated.sql"
 # The tables that the questions use; bronze and silver stay on disk.
 GOLD = ("dim_date", "dim_product", "dim_channel", "dim_region", "fct_sales", "agg_sales_month")
 
@@ -59,3 +64,22 @@ def ask(connection: duckdb.DuckDBPyConnection, question: str) -> duckdb.DuckDBPy
     """Run one question from sql/questions against an open release."""
     # The name is a file name without its extension.
     return connection.sql((QUESTIONS / f"{question}.sql").read_text(encoding="utf-8"))
+
+
+# Late rows change months that were already reported, and readers deserve to be told.
+def restated(lake: Lake) -> list[tuple[Any, ...]]:
+    """Return the months whose net sales differ from the release before the current one."""
+    # The newest release and the one before it.
+    newest = current(lake)
+    # The first release has nothing to be compared with.
+    if newest.number < 2:
+        # No month changed.
+        return []
+    # The same table in both releases.
+    old, new = (current(lake, number).versions["agg_sales_month"] for number in (newest.number - 1, newest.number))
+    # The new version is loaded under its usual name.
+    with open_versions(lake, {"agg_sales_month": new}) as connection:
+        # The old version sits beside it under another name.
+        lake.read(connection, "agg_sales_month", old, into="previous_sales_month")
+        # Month, before, after and difference.
+        return connection.execute(RESTATED.read_text(encoding="utf-8")).fetchall()

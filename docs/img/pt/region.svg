@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 274" width="760" role="img" aria-labelledby="region-t region-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="region-t">1.6% of the batch looks fine; 13.3% of the north does not</title>
+<desc id="region-d">The batch is under its limit of 2 per cent, but the north is over its limit of 10 per cent.</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="274" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">1.6% of the batch looks fine; 13.3% of the north does not</text>
+<g transform="translate(0 54)">
+<text x="20" y="30" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">Batch: 80 of 5,050 rows</text>
+<rect class="breathe" x="250" y="14" width="47.7624" height="22" rx="5" fill="#facc15" fill-opacity="0.85"/>
+<text x="305.762" y="30" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">1,6%</text>
+<text x="20" y="64" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">Limit for the batch</text>
+<rect class="breathe" x="250" y="48" width="60.3" height="22" rx="5" fill="#bef264" fill-opacity="0.85"/>
+<text x="318.3" y="64" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">2,0%</text>
+<text x="20" y="98" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">North: 80 of 603 rows</text>
+<rect class="breathe" x="250" y="82" width="400" height="22" rx="5" fill="#f87171" fill-opacity="0.85"/>
+<text x="658" y="98" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">13,3%</text>
+<text x="20" y="132" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">Limit for one region</text>
+<rect class="breathe" x="250" y="116" width="301.5" height="22" rx="5" fill="#bef264" fill-opacity="0.85"/>
+<text x="559.5" y="132" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">10,0%</text>
+</g>
+<line x1="20" y1="238" x2="740" y2="238" stroke="#2a3036"/>
+<text x="20" y="258" font-size="13" fill="#b9c3ca">Chart of results. Longer bars mean more refused rows. Lime bars are the limits of the contract.</text>
+</svg>

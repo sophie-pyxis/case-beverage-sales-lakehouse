@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 694" width="760" role="img" aria-labelledby="publish-t publish-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="publish-t">The reader sees the new number only after the audit has agreed</title>
+<desc id="publish-d">The loader writes twelve tables, the audit refuses, the reader keeps release 1; after a repair release 2 appears.</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="694" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">The reader sees the new number only after the audit has agreed</text>
+<g transform="translate(0 54)">
+<line x1="76" y1="46" x2="76" y2="590" stroke="#c084fc" stroke-opacity=".45" stroke-dasharray="3 5"/>
+<line x1="228" y1="46" x2="228" y2="590" stroke="#38bdf8" stroke-opacity=".45" stroke-dasharray="3 5"/>
+<line x1="380" y1="46" x2="380" y2="590" stroke="#bef264" stroke-opacity=".45" stroke-dasharray="3 5"/>
+<line x1="532" y1="46" x2="532" y2="590" stroke="#facc15" stroke-opacity=".45" stroke-dasharray="3 5"/>
+<line x1="684" y1="46" x2="684" y2="590" stroke="#f472b6" stroke-opacity=".45" stroke-dasharray="3 5"/>
+<path d="M76 98L228 98" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(228 98) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.17s" begin="-0.00s" repeatCount="indefinite" path="M76 98L228 98"/></circle>
+<path d="M380 144L228 144" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(228 144) rotate(180)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.17s" begin="-0.40s" repeatCount="indefinite" path="M380 144L228 144"/></circle>
+<path d="M380 190L76 190" fill="none" stroke="#f87171" stroke-width="1.9" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(76 190) rotate(180)" fill="#f87171"/>
+<circle class="dot" r="4.2" fill="#f87171" aria-hidden="true"><animateMotion dur="4.34s" begin="-0.80s" repeatCount="indefinite" path="M380 190L76 190"/></circle>
+<path d="M684 236L532 236" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(532 236) rotate(180)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.17s" begin="-1.20s" repeatCount="indefinite" path="M684 236L532 236"/></circle>
+<path d="M532 282L684 282" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(684 282) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.17s" begin="-1.60s" repeatCount="indefinite" path="M532 282L684 282"/></circle>
+<path d="M76 374L228 374" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(228 374) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.17s" begin="-2.00s" repeatCount="indefinite" path="M76 374L228 374"/></circle>
+<path d="M380 420L228 420" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(228 420) rotate(180)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.17s" begin="-2.40s" repeatCount="indefinite" path="M380 420L228 420"/></circle>
+<path d="M380 466L532 466" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(532 466) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.17s" begin="-2.80s" repeatCount="indefinite" path="M380 466L532 466"/></circle>
+<path d="M684 512L532 512" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(532 512) rotate(180)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.17s" begin="-3.20s" repeatCount="indefinite" path="M684 512L532 512"/></circle>
+<path d="M532 558L684 558" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(684 558) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.17s" begin="-3.60s" repeatCount="indefinite" path="M532 558L684 558"/></circle>
+<g class="wave" style="animation-delay:0.45s">
+<rect x="8" y="0" width="136" height="46" rx="12" fill="#14181b"/>
+<rect x="8" y="0" width="136" height="46" rx="12" fill="#c084fc" fill-opacity="0.13" stroke="#c084fc" stroke-width="1.4"/>
+<rect x="14" y="10" width="4" height="26" rx="2" fill="#c084fc"/>
+</g>
+<text x="28" y="27.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Loader</text>
+<g class="wave" style="animation-delay:0.9s">
+<rect x="160" y="0" width="136" height="46" rx="12" fill="#14181b"/>
+<rect x="160" y="0" width="136" height="46" rx="12" fill="#38bdf8" fill-opacity="0.13" stroke="#38bdf8" stroke-width="1.4"/>
+<rect x="166" y="10" width="4" height="26" rx="2" fill="#38bdf8"/>
+</g>
+<text x="180" y="27.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Tables</text>
+<g class="wave" style="animation-delay:1.35s">
+<rect x="312" y="0" width="136" height="46" rx="12" fill="#14181b"/>
+<rect x="312" y="0" width="136" height="46" rx="12" fill="#bef264" fill-opacity="0.13" stroke="#bef264" stroke-width="1.4"/>
+<rect x="318" y="10" width="4" height="26" rx="2" fill="#bef264"/>
+</g>
+<text x="332" y="27.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Audit</text>
+<g class="wave" style="animation-delay:1.8s">
+<rect x="464" y="0" width="136" height="46" rx="12" fill="#14181b"/>
+<rect x="464" y="0" width="136" height="46" rx="12" fill="#facc15" fill-opacity="0.13" stroke="#facc15" stroke-width="1.4"/>
+<rect x="470" y="10" width="4" height="26" rx="2" fill="#facc15"/>
+</g>
+<text x="484" y="27.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Release</text>
+<g class="wave" style="animation-delay:2.25s">
+<rect x="616" y="0" width="136" height="46" rx="12" fill="#14181b"/>
+<rect x="616" y="0" width="136" height="46" rx="12" fill="#f472b6" fill-opacity="0.13" stroke="#f472b6" stroke-width="1.4"/>
+<rect x="622" y="10" width="4" height="26" rx="2" fill="#f472b6"/>
+</g>
+<text x="636" y="27.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Report</text>
+<rect class="breathe" x="648.78" y="308" width="70.44" height="28" rx="8" fill="#14181b" stroke="#facc15"/>
+<text x="684" y="326.5" font-size="13" font-weight="400" fill="#f2f4f3" text-anchor="middle">old total</text>
+<rect x="117.79" y="73" width="68.42" height="20" rx="6" fill="#0b0d0e"/>
+<text x="152" y="87.5" font-size="13" fill="#f2f4f3" text-anchor="middle">12 writes</text>
+<rect x="267.905" y="119" width="72.19" height="20" rx="6" fill="#0b0d0e"/>
+<text x="304" y="133.5" font-size="13" fill="#f2f4f3" text-anchor="middle">read back</text>
+<rect x="199.315" y="165" width="57.37" height="20" rx="6" fill="#0b0d0e"/>
+<text x="228" y="179.5" font-size="13" fill="#f2f4f3" text-anchor="middle">refused</text>
+<rect x="566.835" y="211" width="82.33" height="20" rx="6" fill="#0b0d0e"/>
+<text x="608" y="225.5" font-size="13" fill="#f2f4f3" text-anchor="middle">which one?</text>
+<rect x="573.53" y="257" width="68.94" height="20" rx="6" fill="#0b0d0e"/>
+<text x="608" y="271.5" font-size="13" fill="#f2f4f3" text-anchor="middle">release 1</text>
+<rect x="117.79" y="349" width="68.42" height="20" rx="6" fill="#0b0d0e"/>
+<text x="152" y="363.5" font-size="13" fill="#f2f4f3" text-anchor="middle">12 writes</text>
+<rect x="267.905" y="395" width="72.19" height="20" rx="6" fill="#0b0d0e"/>
+<text x="304" y="409.5" font-size="13" fill="#f2f4f3" text-anchor="middle">read back</text>
+<rect x="427.315" y="441" width="57.37" height="20" rx="6" fill="#0b0d0e"/>
+<text x="456" y="455.5" font-size="13" fill="#f2f4f3" text-anchor="middle">publish</text>
+<rect x="566.835" y="487" width="82.33" height="20" rx="6" fill="#0b0d0e"/>
+<text x="608" y="501.5" font-size="13" fill="#f2f4f3" text-anchor="middle">which one?</text>
+<rect x="573.53" y="533" width="68.94" height="20" rx="6" fill="#0b0d0e"/>
+<text x="608" y="547.5" font-size="13" fill="#f2f4f3" text-anchor="middle">release 2</text>
+</g>
+<line x1="20" y1="658" x2="740" y2="658" stroke="#2a3036"/>
+<text x="20" y="678" font-size="13" fill="#b9c3ca">Sequence. Time runs downwards. Solid lines are calls, dashed lines are answers, red is a refusal.</text>
+</svg>

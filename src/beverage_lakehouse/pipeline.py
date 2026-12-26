@@ -31,7 +31,10 @@ import duckdb
 from . import audit
 
 # The contract is read again on each load, so a change needs no new release of the code.
-from .contract import Contract, load as load_contract
+from .contract import Contract
+
+# Renamed, because this module has its own load().
+from .contract import load as load_contract
 
 # The pointer that readers follow.
 from .release import Release, begin, publish
@@ -82,7 +85,7 @@ def check_batch_id(batch_id: str) -> None:
 
 
 # Everything stays text here; judging the values is the work of silver.
-def read_landing(connection: duckdb.DuckDBPyConnection, path: Path, columns: list[str], table: str, batch_id: str) -> int:
+def read_landing(db: duckdb.DuckDBPyConnection, path: Path, columns: list[str], table: str, batch_id: str) -> int:
     """Load one CSV file into a DuckDB table and return its line count, made without DuckDB."""
     # A missing file is the most common fault of a feed.
     if not path.is_file():
@@ -107,9 +110,11 @@ def read_landing(connection: duckdb.DuckDBPyConnection, path: Path, columns: lis
     # A line with too few or too many values cannot be trusted at all.
     try:
         # Batch and line number identify every row from here to the last table.
-        connection.execute(
+        db.execute(
             # The path and the batch are bound values, so a quote in a folder name is harmless.
-            f"create table {table} as select *, ? as batch_id, row_number() over () as _row from read_csv(?, {options})",
+            f"create table {table} as select *, ? as batch_id, row_number() over () as _row "
+            # DuckDB reads the file itself, which is far faster than Python loops.
+            f"from read_csv(?, {options})",
             # In the order of the question marks.
             [batch_id, str(path)],
         )
@@ -182,7 +187,15 @@ def load(lake: Lake, batch_id: str, landing: Path, contract: Contract | None = N
             # Write the new batch beside the released ones.
             versions[f"bronze_{name}"] = write_bronze(
                 # The short name says which layer and which feed.
-                lake, f"bronze_{name}", connection.table(f"landed_{name}"), batch_id, base
+                lake,
+                # The short name says which layer and which feed.
+                f"bronze_{name}",
+                # The rows of the file, still in memory.
+                connection.table(f"landed_{name}"),
+                # Only this partition is replaced.
+                batch_id,
+                # The released version is the ground to build on.
+                base,
             )
             # Read back every batch, because silver is built from the whole history.
             lake.read(connection, f"bronze_{name}", versions[f"bronze_{name}"])

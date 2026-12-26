@@ -1,32 +1,124 @@
+# The definition of the package: who it is, what it needs and how it is checked.
+# Who reads it: pip, uv, ruff, mypy and pytest. requirements.lock is made from it.
+#
+#   pyproject.toml -> uv pip compile -> requirements.lock -> tasks.py -> .venv
+
+# How the package is built.
 [build-system]
-requires = ["setuptools>=77"]
+# setuptools is enough for plain Python files.
+requires = ["setuptools>=80"]
+# The standard entry point of that tool.
 build-backend = "setuptools.build_meta"
 
+# What a person sees on a package index.
 [project]
+# The name for pip; the import name uses an underscore.
 name = "beverage-lakehouse"
-version = "1.0.0"
-description = "A small lakehouse that never loses a sale without saying so."
+# Two, because the storage format and the commands changed.
+version = "2.0.0"
+# One sentence that says what is special here.
+description = "A small lakehouse where a reader sees a whole, checked load or the previous one."
+# Shown as the long description.
 readme = "README.md"
-requires-python = ">=3.11"
+# The oldest version that the CI runs.
+requires-python = ">=3.12"
+# Anyone may use and change the code.
 license = "MIT"
+# The author of the case.
 authors = [{ name = "Sophie Pyxis" }]
-dependencies = ["pyspark==4.0.1", "pyyaml>=6.0"]
+# Three packages, all with ready-made files for macOS, Linux and Windows; no Java.
+dependencies = [
+  # Writes and reads the Delta format.
+  "deltalake>=1.7,<2",
+  # Runs the SQL inside the process.
+  "duckdb>=2.0,<3",
+  # Reads the contract.
+  "pyyaml>=6.0.2",
+]
 
+# Packages that only some readers need.
 [project.optional-dependencies]
-dev = ["pytest>=8", "ruff>=0.8"]
+# Emulated cloud storage on this computer.
+emulators = [
+  # Creates the container in the Azure emulator.
+  "azure-storage-blob>=12.31",
+  # The S3 emulator itself, with the library that creates the bucket.
+  "moto[server]>=5.2",
+]
+# Tools for people who change the code.
+dev = [
+  # Finds wrong types before the code runs.
+  "mypy>=1.18",
+  # Runs the tests.
+  "pytest>=9",
+  # Checks style and format.
+  "ruff>=0.14",
+  # Type information for the YAML package.
+  "types-pyyaml",
+]
 
+# The command that an install creates.
 [project.scripts]
-beverage-lakehouse = "beverage_lakehouse.pipeline:main"
+# The same function as `python -m beverage_lakehouse`.
+beverage-lakehouse = "beverage_lakehouse.__main__:main"
 
+# Where the packages are.
 [tool.setuptools.packages.find]
+# The src folder keeps tests from importing files that were never installed.
 where = ["src"]
 
+# Files that are not Python but belong to the package.
+[tool.setuptools.package-data]
+# Without this line a normal install would have no contract and no SQL.
+beverage_lakehouse = ["contracts/*.yml", "sql/*.sql", "sql/questions/*.sql"]
+
+# How the tests run.
 [tool.pytest.ini_options]
+# Keeps pytest out of the generated folders.
 testpaths = ["tests"]
+# A short report that always names the reason of a skipped test.
+addopts = "-rs"
 
+# Style and common mistakes.
 [tool.ruff]
-line-length = 100
-src = ["src", "tests"]
+# Room for a comment that says something.
+line-length = 120
+# The import order depends on knowing what is ours.
+src = ["src", "tools", "tests"]
 
+# Which rules are on.
 [tool.ruff.lint]
-select = ["E", "F", "I", "UP", "B", "SIM"]
+# Errors, imports, modern syntax, likely bugs and simpler forms.
+select = ["E", "F", "I", "UP", "B", "SIM", "C4", "PIE", "RET"]
+
+# Some files break a rule on purpose.
+[tool.ruff.lint.per-file-ignores]
+# This file runs before the environment exists, so it must check the version of Python itself.
+"tasks.py" = ["UP036"]
+# The tools folder must be added to the path before its modules can be imported.
+"tests/test_tools.py" = ["E402"]
+# These lines hold HTML, where a break inside a tag is harder to read than a long line.
+"tools/page.py" = ["E501"]
+# One drawing call per line reads like a table of coordinates.
+"tools/build_docs.py" = ["E501"]
+# The same reason for the opening scene.
+"tools/scene.py" = ["E501"]
+
+# Types.
+# The type checker reads its settings from this table.
+[tool.mypy]
+# No untyped function may slip in.
+strict = true
+# Everything that is Python in this repository.
+files = ["src", "tools", "tests", "tasks.py"]
+# A list works on every system, where a colon would not split paths on Windows.
+mypy_path = ["src", "tools", "tests"]
+# The tools are scripts without a package, so names are taken from these folders.
+explicit_package_bases = true
+
+# These libraries ship no type information.
+[[tool.mypy.overrides]]
+# Used only by the emulators.
+module = ["boto3.*", "moto.*"]
+# The rest of the code stays strict.
+ignore_missing_imports = true

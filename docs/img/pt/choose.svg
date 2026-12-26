@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 434" width="760" role="img" aria-labelledby="choose-t choose-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="choose-t">One computer is enough until a rebuild misses its window</title>
+<desc id="choose-d">If a rebuild fits in its window keep DuckDB; if not, merge only changed batches; if it still does not fit, use Spark.</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="434" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">One computer is enough until a rebuild misses its window</text>
+<g transform="translate(0 54)">
+<path d="M340 44L490 44" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(490 44) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.14s" begin="-0.00s" repeatCount="indefinite" path="M340 44L490 44"/></circle>
+<path d="M190 82L190 130" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(190 130) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-0.40s" repeatCount="indefinite" path="M190 82L190 130"/></circle>
+<path d="M340 168L490 168" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(490 168) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.14s" begin="-0.80s" repeatCount="indefinite" path="M340 168L490 168"/></circle>
+<path d="M190 206L190 246" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(190 246) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-1.20s" repeatCount="indefinite" path="M190 206L190 246"/></circle>
+<g class="wave" style="animation-delay:0.45s">
+<rect x="40" y="6" width="300" height="76" rx="12" fill="#14181b"/>
+<rect x="40" y="6" width="300" height="76" rx="12" fill="#38bdf8" fill-opacity="0.13" stroke="#38bdf8" stroke-width="1.4"/>
+<rect x="46" y="16" width="4" height="56" rx="2" fill="#38bdf8"/>
+</g>
+<text x="60" y="39" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Does a full rebuild fit in its</text>
+<text x="60" y="58" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">time window?</text>
+<path transform="translate(309 16) scale(.85)" d="M12 3a9 9 0 1 0 .01 0M12 7v5l4 3" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:0.9s">
+<rect x="40" y="130" width="300" height="76" rx="12" fill="#14181b"/>
+<rect x="40" y="130" width="300" height="76" rx="12" fill="#38bdf8" fill-opacity="0.13" stroke="#38bdf8" stroke-width="1.4"/>
+<rect x="46" y="140" width="4" height="56" rx="2" fill="#38bdf8"/>
+</g>
+<text x="60" y="163" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Does it fit when only changed</text>
+<text x="60" y="182" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">batches are merged?</text>
+<path transform="translate(309 140) scale(.85)" d="M12 3a9 9 0 1 0 .01 0M12 7v5l4 3" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:1.35s">
+<rect x="490" y="6" width="250" height="76" rx="12" fill="#14181b"/>
+<rect x="490" y="6" width="250" height="76" rx="12" fill="#6ee7b7" fill-opacity="0.13" stroke="#6ee7b7" stroke-width="2.6"/>
+<rect x="496" y="16" width="4" height="56" rx="2" fill="#6ee7b7"/>
+</g>
+<text x="510" y="40" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Rebuild with DuckDB</text>
+<text x="510" y="59" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">simple; this project</text>
+<path transform="translate(709 16) scale(.85)" d="M4 13l5 5L20 6" fill="none" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:1.8s">
+<rect x="490" y="130" width="250" height="76" rx="12" fill="#14181b"/>
+<rect x="490" y="130" width="250" height="76" rx="12" fill="#c084fc" fill-opacity="0.13" stroke="#c084fc" stroke-width="1.4"/>
+<rect x="496" y="140" width="4" height="56" rx="2" fill="#c084fc"/>
+</g>
+<text x="510" y="164" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Delta MERGE</text>
+<text x="510" y="183" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">same files, more code</text>
+<path transform="translate(709 140) scale(.85)" d="M12 3l9 5-9 5-9-5zM3 12l9 5 9-5M3 16l9 5 9-5" fill="none" stroke="#c084fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:2.25s">
+<rect x="40" y="246" width="300" height="76" rx="12" fill="#14181b"/>
+<rect x="40" y="246" width="300" height="76" rx="12" fill="#a1a1aa" fill-opacity="0.13" stroke="#a1a1aa" stroke-width="1.4"/>
+<rect x="46" y="256" width="4" height="56" rx="2" fill="#a1a1aa"/>
+</g>
+<text x="60" y="280" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Spark on a cluster</text>
+<text x="60" y="299" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">reads the same Delta tables</text>
+<path transform="translate(309 256) scale(.85)" d="M7 19a4 4 0 0 1-1-8 6 6 0 0 1 12-1 4.500 4.500 0 0 1 0 9z" fill="none" stroke="#a1a1aa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="397.885" y="19" width="34.23" height="20" rx="6" fill="#0b0d0e"/>
+<text x="415" y="33.5" font-size="13" fill="#f2f4f3" text-anchor="middle">yes</text>
+<rect x="197" y="96" width="26.82" height="20" rx="6" fill="#0b0d0e"/>
+<text x="210.41" y="110.5" font-size="13" fill="#f2f4f3" text-anchor="middle">no</text>
+<rect x="397.885" y="143" width="34.23" height="20" rx="6" fill="#0b0d0e"/>
+<text x="415" y="157.5" font-size="13" fill="#f2f4f3" text-anchor="middle">yes</text>
+<rect x="197" y="216" width="26.82" height="20" rx="6" fill="#0b0d0e"/>
+<text x="210.41" y="230.5" font-size="13" fill="#f2f4f3" text-anchor="middle">no</text>
+</g>
+<line x1="20" y1="398" x2="740" y2="398" stroke="#2a3036"/>
+<text x="20" y="418" font-size="13" fill="#b9c3ca">Decision. Start at the top. A blue box is a question; mint is what this project uses.</text>
+</svg>
