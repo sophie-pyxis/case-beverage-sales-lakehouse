@@ -10,6 +10,9 @@ What it returns: nothing; a failed assertion stops the CI.
 # Lets annotations use modern syntax on every supported version.
 from __future__ import annotations
 
+# The environment of the second Python.
+import os
+
 # The build works on a copy of the source.
 import shutil
 
@@ -67,6 +70,19 @@ def test_a_known_failure_is_one_clear_line(tmp_path: Path, capsys: pytest.Captur
     assert error.count("\n") == 1
 
 
+# Windows with Python 3.12 still uses a code page without line characters.
+def test_the_answers_print_on_an_old_code_page(tmp_path: Path) -> None:
+    """The tour ends well when the output starts as cp1252."""
+    # The same environment, with the old code page.
+    environment = {**os.environ, "PYTHONIOENCODING": "cp1252", "PYTHONUTF8": "0"}
+    # A new process, because the encoding is chosen at its start.
+    command = [sys.executable, "-m", "beverage_lakehouse", "--root", str(tmp_path), "up"]
+    # Bytes, so this test does not decode anything itself.
+    done = subprocess.run(command, capture_output=True, env=environment, check=False)
+    # A character that cannot be printed would end with code 1.
+    assert done.returncode == 0, done.stderr
+
+
 # The old version worked only from the folder of the author.
 def test_a_normal_install_contains_the_contract_and_the_sql(tmp_path: Path) -> None:
     """The wheel runs without the repository, in a Python that cannot see the source."""
@@ -100,7 +116,7 @@ def test_a_normal_install_contains_the_contract_and_the_sql(tmp_path: Path) -> N
         str(source),
     ]
     # The output is kept for the message of a failure.
-    done = subprocess.run(build, capture_output=True, text=True, check=False)
+    done = subprocess.run(build, capture_output=True, encoding="utf-8", check=False)
     # pip explains itself on stderr.
     assert done.returncode == 0, done.stderr
     # Unpacking a wheel is what an install does.
@@ -113,8 +129,10 @@ def test_a_normal_install_contains_the_contract_and_the_sql(tmp_path: Path) -> N
     program += "import beverage_lakehouse as b; print(b.__file__); sys.argv[1:] = ['--root', 'work', 'up']; "
     # The same entry point as the command line.
     program += "runpy.run_module('beverage_lakehouse', run_name='__main__')"
+    # The second Python with the program above.
+    command = [sys.executable, "-c", program]
     # A working folder far from the repository.
-    done = subprocess.run([sys.executable, "-c", program], cwd=tmp_path, capture_output=True, text=True, check=False)
+    done = subprocess.run(command, cwd=tmp_path, capture_output=True, encoding="utf-8", check=False)
     # A missing contract or SQL file would end here.
     assert done.returncode == 0, done.stderr
     # Proof that the source tree was not used.

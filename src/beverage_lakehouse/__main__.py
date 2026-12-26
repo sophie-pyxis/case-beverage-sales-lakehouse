@@ -19,6 +19,9 @@ import sys
 # nullcontext does nothing, for a lake in a plain folder; the other name is the common type.
 from contextlib import AbstractContextManager, nullcontext
 
+# The type of a normal output; a test may put something else in its place.
+from io import TextIOWrapper
+
 # Paths work the same on all systems.
 from pathlib import Path
 
@@ -120,6 +123,10 @@ def _parser() -> argparse.ArgumentParser:
 # Returns a code and never calls exit, so a test can call it.
 def main(arguments: list[str] | None = None) -> int:
     """Run one command and return the exit code."""
+    # DuckDB draws tables with line characters, which an old Windows code page cannot print.
+    if isinstance(sys.stdout, TextIOWrapper):
+        # UTF-8 holds every character, on every system.
+        sys.stdout.reconfigure(encoding="utf-8")
     # Wrong words end here with a help text.
     options = _parser().parse_args(arguments)
     # Delta needs an absolute path, because a relative one could mean two folders.
