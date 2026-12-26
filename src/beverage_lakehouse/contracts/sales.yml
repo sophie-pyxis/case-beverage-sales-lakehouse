@@ -1,0 +1,51 @@
+# The agreement with the team that sends the sales file: shape, rules and limits.
+# Who reads it: contract.py, at the start of every load. Change a rule here, not in the code.
+#
+#   sales.yml -> contract.load() -> rules.py (reasons), silver.sql (copies), audit.sql (limits)
+
+# The name used in messages, so an alert says which feed is broken.
+dataset: sales
+# The team to call when a batch is refused; an alert without an owner is noise.
+owner: sales-operations
+# What one line means, because counting the wrong thing is the first error in any total.
+grain: one row per sale line
+# Two lines with this value are the same sale, whatever else they say.
+key: sale_line_id
+# Order matters: the header of the file must match these names exactly.
+columns:
+  # Identity of the line, given by the till system.
+  sale_line_id: { type: string, required: true }
+  # Day of the sale, not the day when the file arrived; late rows depend on this difference.
+  sale_date: { type: date, required: true }
+  # Code of the product, the join key of the product table.
+  product_code: { type: string, required: true }
+  # Brand name, needed for the brand questions.
+  brand: { type: string, required: true }
+  # Can or bottle and its size, kept as the source writes it.
+  package: { type: string, required: true }
+  # Sales region, also the group for the second quarantine limit below.
+  region: { type: string, required: true }
+  # Where the drink was sold; it may be missing from the reference file.
+  channel: { type: string, required: true }
+  # Exact decimal, because binary fractions lose cents in long sums.
+  amount: { type: "decimal(18,2)", required: true }
+# Choices of the business. An unknown word here stops the load, so a typing mistake is never ignored.
+rules:
+  # `return` keeps the row and lowers net sales; `quarantine` sets it aside.
+  negative_amount: return
+  # `keep` counts the sale under the group "unknown"; `quarantine` sets it aside.
+  unknown_channel: keep
+  # Two different versions of one sale in one file: `quarantine` refuses to guess; `keep_first` takes the first line.
+  conflicting_copies: quarantine
+# Numbers that decide between publishing and stopping.
+thresholds:
+  # Share of refused rows in the new batch alone, so a long history cannot dilute it.
+  max_quarantine_ratio: 0.02
+  # The same share inside one group, so a good total cannot hide one broken region.
+  max_quarantine_ratio_per_group: 0.10
+  # The column that forms those groups.
+  group_by: region
+  # Smaller groups are not judged, because one bad row in five is not a trend.
+  min_group_rows: 50
+  # An earlier date is a typing mistake: the synthetic company of this case opened on this day.
+  first_sale_date: 2020-01-01
