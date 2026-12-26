@@ -1,6 +1,8 @@
+**English** | [Português](../pt-BR/adr/0004-stop-the-release.md)
+
 # 0004: A failed check stops the release
 
-**Status:** accepted | **Architect:** Sophie Pyxis
+**Status:** superseded by [0005](0005-write-audit-publish.md) | **Architect:** Sophie Pyxis
 
 ## Context
 
@@ -16,8 +18,12 @@ Run eight checks after gold. Any failure raises an error.
 
 ## Consequences
 
-- Someone must be on call for the source.
-- Tables are already written when the check fails. In production, write to a staging schema and swap after the checks.
+- Somebody must be on call for the source.
+- **The flaw:** the tables are already overwritten when the check fails. The process stops; the wrong number stays.
+
+## The sign that it is time to change
+
+It came with the first test that read the report after the alarm: it showed 150.00 where 100.00 was the last good total.
 
 ## Sources
 

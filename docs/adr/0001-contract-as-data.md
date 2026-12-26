@@ -1,24 +1,33 @@
-# 0001: The contract is a file, not code
+**English** | [Português](../pt-BR/adr/0001-contract-as-data.md)
 
-**Status:** accepted | **Architect:** Sophie Pyxis
+# 0001: The contract is a file, and it drives the rules
+
+**Status:** accepted; completed in version 2 | **Architect:** Sophie Pyxis
 
 ## Context
 
-Rules were scattered through transformations, so nobody could say what the source had promised.
+Rules were scattered through transformations, so nobody could say what the source had promised. Version 1 moved them to a file, but the code never read the section `rules`: changing `negative_amount` changed nothing.
 
 ## Decision
 
-Keep columns, types, required fields and the quarantine limit in `contracts/sales.yml`. Silver reads it at run time.
+Columns, types, required fields, business rules and limits live in `src/beverage_lakehouse/contracts/sales.yml`. The code reads the file on every load and refuses a file that it cannot obey completely: an unknown rule, a misspelt limit or a type without a strict pattern stops the load.
 
 ## Options refused
 
 - Checks written in each job: they drift apart.
 - A quality platform: right for dozens of sources, too much for one.
+- Ignoring unknown entries: a typing mistake would switch a rule off in silence.
 
 ## Consequences
 
-- The source owner can review the contract.
-- Rules that compare columns still need code.
+- The owner of the source can review the contract.
+- Three rules can be changed with one word each, and a test covers each of them.
+- A new kind of rule still needs code. The contract chooses; it does not program.
+- The file travels inside the package, so a normal install works.
+
+## The sign that it is time to change
+
+Several feeds need the same rules, or people outside the team must edit them. Then a contract standard or a registry pays off.
 
 ## Sources
 
