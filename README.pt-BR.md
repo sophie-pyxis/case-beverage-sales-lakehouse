@@ -8,6 +8,8 @@ Um lakehouse pequeno em que o leitor vê uma carga inteira e conferida, ou a ant
 
 > **Estudo de caso para mentoria.** Inspirado em desafios de contratação que fiz e em processos seletivos que conduzi, no setor de bebidas. Reescrito do zero com dados sintéticos e sem vínculo com nenhuma empresa. Tenho mais de 12 anos na área de dados, incluindo pesquisa, e já liderei e contratei times de dados.
 
+> **Por que este repositório foi refeito.** Ele substitui uma versão anterior minha. Em 2026, refiz a arquitetura, o código, os testes e a documentação com os padrões que aprendi na prática e que hoje ensino em mentorias. O resultado é um case para estudar, apresentar e discutir.
+
 **[Abrir a página interativa](https://sophie-pyxis.github.io/case-beverage-sales-lakehouse/pt/)**: quebre um lote você mesmo e veja o que o relatório mostra em cada momento.
 
 ## O problema em um minuto
