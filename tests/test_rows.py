@@ -417,7 +417,7 @@ def test_a_channel_with_two_groups_stops_the_release(lake: Lake, tmp_path: Path)
     # The bar is in two groups.
     (tmp_path / "channels.csv").write_text("channel,channel_group\nbar,on-premise\nbar,leisure\n", encoding="utf-8")
     # The message counts the contradictions.
-    with pytest.raises(AuditError, match="1 channels with two groups"):
+    with pytest.raises(AuditError, match="channels with two groups: 1"):
         # Refused.
         # The lake of the running test.
         load(lake, DAY1, tmp_path)

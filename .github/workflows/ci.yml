@@ -34,6 +34,24 @@ jobs:
       - run: python tasks.py lint
       # All tests, offline.
       - run: python tasks.py test
+  # The Azure emulator needs Node, so it has a job of its own; no cloud account is involved.
+  azure-emulator:
+    # Node and Python are already on this system.
+    runs-on: ubuntu-latest
+    # The download of the emulator is the slowest part.
+    timeout-minutes: 10
+    # The steps in order.
+    steps:
+      # The code of this repository.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1 of the official action
+      # The oldest supported Python.
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0 of the official action
+        # One version is enough here, because the emulator is the subject.
+        with: { python-version: "3.12" }
+      # Downloads Azurite once and runs the whole tour on it.
+      - run: python tasks.py azure
+      # The integration test finds the emulator in the npm cache.
+      - run: python tasks.py test tests/test_emulators.py
   # Looks for keys and passwords in the whole history.
   secrets:
     # The scanner needs Linux only.

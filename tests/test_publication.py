@@ -48,7 +48,7 @@ from beverage_lakehouse.release import ReleaseConflict, begin, clean, current, p
 from beverage_lakehouse.store import TABLES, Lake, LakeError
 
 # The building blocks of the tests.
-from scenes import DAY1, DAY2, ingest, line, many, rows, total
+from scenes import DAY1, DAY2, ingest, line, many, rows, total, winners
 
 # Ten good rows and ten without an amount: far over every limit.
 HALF_BROKEN = [*many(10, 100), *many(10, 200, amount="")]
@@ -223,6 +223,13 @@ def test_two_first_loads_cannot_both_publish(lake: Lake) -> None:
         publish(lake, slow, DAY2, {"fct_sales": 1})
     # The first one stays.
     assert current(lake).batch_id == DAY1
+
+
+# The storage itself must decide, because a check in Python leaves a gap.
+def test_exactly_one_of_four_simultaneous_publications_wins(lake: Lake) -> None:
+    """Ten rounds with four rivals give one winner each."""
+    # One lucky round proves little, so there are ten.
+    assert [winners(lake) for _ in range(10)] == [1] * 10
 
 
 # A refused batch leaves rows in the newest version of bronze.

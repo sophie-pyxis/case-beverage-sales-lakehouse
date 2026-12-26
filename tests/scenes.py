@@ -10,6 +10,9 @@ What it returns: rows as lists, or values read from the lake.
 # Lets annotations use modern syntax on every supported version.
 from __future__ import annotations
 
+# Real threads make the rivals overlap.
+from concurrent.futures import ThreadPoolExecutor
+
 # Money is compared exactly, never as a float.
 from decimal import Decimal
 
@@ -24,6 +27,9 @@ from beverage_lakehouse.pipeline import Outcome, load
 
 # A look at any table at any version.
 from beverage_lakehouse.reader import open_release, open_versions
+
+# The pointer and its rivals.
+from beverage_lakehouse.release import ReleaseConflict, begin, publish
 
 # The lake that the fixture creates.
 from beverage_lakehouse.store import Lake
@@ -78,3 +84,29 @@ def rows(lake: Lake, versions: dict[str, int], query: str) -> list[tuple[object,
     with open_versions(lake, versions) as connection:
         # Plain tuples are easy to compare.
         return connection.execute(query).fetchall()
+
+
+# A check before a write is not enough: four writers may pass the check at the same instant.
+def winners(lake: Lake) -> int:
+    """Let four loads publish at the same time and return how many succeed."""
+    # All four start from the same release.
+    base = begin(lake)
+
+    # One of the four rivals.
+    def rival(number: int) -> bool:
+        """Try to publish and say whether it worked."""
+        # Losing is a normal answer here.
+        try:
+            # Any version number will do, because only the pointer is under test.
+            publish(lake, base, f"2025-08-{number:02d}", {"fct_sales": number})
+        # The storage refused this one.
+        except ReleaseConflict:
+            # A loser.
+            return False
+        # A winner.
+        return True
+
+    # Four threads, so the requests really overlap.
+    with ThreadPoolExecutor(4) as pool:
+        # True counts as one.
+        return sum(pool.map(rival, range(1, 5)))

@@ -35,8 +35,11 @@ from beverage_lakehouse.pipeline import load
 # The parts that depend on the storage most.
 from beverage_lakehouse.release import ReleaseConflict, begin, clean, publish
 
+# A second lake in the same bucket keeps the rivals apart from the story.
+from beverage_lakehouse.store import Lake
+
 # The building blocks of the tests.
-from scenes import DAY1, DAY2, many, total
+from scenes import DAY1, DAY2, many, total, winners
 
 
 # One story per emulator, because starting it takes longer than the story.
@@ -68,6 +71,8 @@ def test_the_same_promises_hold_on_object_storage(name: str, tmp_path: Path) -> 
             with pytest.raises(ReleaseConflict):
                 # Built on the empty lake.
                 publish(lake, base, DAY2, {"fct_sales": 0})
+            # Three rounds with four rivals over HTTP.
+            assert [winners(Lake(f"{lake.root}/rivals", lake.options)) for _ in range(3)] == [1] * 3
             # The repaired batch replaces the refused one.
             write_batch(tmp_path / DAY2, many(10, 100))
             # Release 2.

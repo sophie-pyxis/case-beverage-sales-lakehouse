@@ -165,7 +165,7 @@ def rows() -> Figure:
     # Rows with a reason.
     f.box("bad", 20, 344, 210, 70, "risk", f"{first['invalid']} in quarantine", "with every reason", icon="warning")
     # Rows that count.
-    f.box("good", 275, 344, 210, 70, "gold", f"{int(valid):,} valid", "one row per sale", icon="tick")
+    f.box("good", 275, 344, 210, 70, "gold", f"{valid} valid", "one row per sale", icon="tick")
     # Copies with a pointer to the winner.
     f.box("copy", 530, 344, 210, 70, "app", f"{first['duplicates']} duplicates", "with the line that stayed", icon="layers")
     # The first independent count.
@@ -569,8 +569,8 @@ def content() -> Page:
                 "Months that changed in release 2, because of late sales and corrections",
                 # Before and after stand side by side.
                 ["Month", "Before", "After", "Difference"],
-                # Money with separators.
-                [[month, *(money(value) for value in values)] for month, *values in RESULTS["restated"]],
+                # A special hyphen keeps year and month on one line; money gets separators.
+                [[month.replace("-", "\u2011"), *(money(value) for value in values)] for month, *values in RESULTS["restated"]],
             ),
             # Seconds, with the computer in the caption.
             (
@@ -620,6 +620,7 @@ def content() -> Page:
         simulator_title="Break a batch and watch the report",
         # One picture from an article of the author.
         pictures=[
+            # File, caption and address of the article.
             (
                 # Stored in the repository, so the page needs no network.
                 "img/dev/three-streams.jpeg",

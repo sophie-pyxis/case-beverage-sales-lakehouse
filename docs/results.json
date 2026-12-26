@@ -149,18 +149,18 @@
   "first": {
     "checks": 12,
     "details": {
-      "amounts agree": "silver 1225728.66, fact 1225728.66, summary 1225728.66",
-      "dim_channel is complete and unique": "0 sales without a row, 0 repeated keys",
-      "dim_date is complete and unique": "0 sales without a row, 0 repeated keys",
-      "dim_product is complete and unique": "0 sales without a row, 0 repeated keys",
-      "dim_region is complete and unique": "0 sales without a row, 0 repeated keys",
-      "every line of the file reached bronze": "20100 in the file, 20100 in bronze",
-      "every row has exactly one destination": "20100 = 19900 valid + 100 quarantined + 100 duplicates",
-      "no group hides behind the total": "north: 13 of 2390 rows, limit 10%",
-      "one row per sale": "19900 rows, 19900 sales",
-      "refused rows are under the limit": "100 of 20100 rows, limit 2%",
-      "the channel reference agrees with itself": "0 channels with two groups",
-      "the release holds the expected batches": "1 batches"
+      "amounts agree": "silver 1,225,728.66, fact 1,225,728.66, summary 1,225,728.66",
+      "dim_channel is complete and unique": "sales without a row: 0, repeated keys: 0",
+      "dim_date is complete and unique": "sales without a row: 0, repeated keys: 0",
+      "dim_product is complete and unique": "sales without a row: 0, repeated keys: 0",
+      "dim_region is complete and unique": "sales without a row: 0, repeated keys: 0",
+      "every line of the file reached bronze": "20,100 in the file, 20,100 in bronze",
+      "every row has exactly one destination": "20,100 = 19,900 valid + 100 quarantined + 100 duplicates",
+      "no group hides behind the total": "north: 13 of 2,390 rows, limit 10%",
+      "one row per sale": "19,900 rows, 19,900 sales",
+      "refused rows are under the limit": "100 of 20,100 rows, limit 2%",
+      "the channel reference agrees with itself": "channels with two groups: 0",
+      "the release holds the expected batches": "number of batches: 1"
     },
     "totals": {
       "fact": "1225728.66",

@@ -10,6 +10,9 @@ What it returns: nothing; a failed assertion stops the CI.
 # Lets annotations use modern syntax on every supported version.
 from __future__ import annotations
 
+# The build works on a copy of the source.
+import shutil
+
 # A second Python checks the installed form.
 import subprocess
 
@@ -40,7 +43,7 @@ def test_the_tour_works_from_an_empty_folder(tmp_path: Path, capsys: pytest.Capt
     # Zero means success.
     assert main([*root, "up"]) == 0
     # The number that the README prints.
-    assert "20100 = 19900 valid + 100 quarantined + 100 duplicates" in capsys.readouterr().out
+    assert "20,100 = 19,900 valid + 100 quarantined + 100 duplicates" in capsys.readouterr().out
     # A question by its name.
     assert main([*root, "ask", "03_lowest_brand_by_region"]) == 0
     # The weakest brand of the synthetic data.
@@ -67,6 +70,14 @@ def test_a_known_failure_is_one_clear_line(tmp_path: Path, capsys: pytest.Captur
 # The old version worked only from the folder of the author.
 def test_a_normal_install_contains_the_contract_and_the_sql(tmp_path: Path) -> None:
     """The wheel runs without the repository, in a Python that cannot see the source."""
+    # A copy, because a build leaves folders behind and old files there would hide a missing one.
+    source = tmp_path / "source"
+    # Only what belongs to the package.
+    shutil.copytree(ROOT / "src", source / "src", ignore=shutil.ignore_patterns("*.egg-info", "__pycache__"))
+    # The definition, the description and the licence.
+    for name in ("pyproject.toml", "README.md", "LICENSE"):
+        # Same names, same content.
+        shutil.copy(ROOT / name, source)
     # The same command as `pip install .`, without the network.
     build = [
         # The Python that runs the tests has pip and setuptools.
@@ -86,7 +97,7 @@ def test_a_normal_install_contains_the_contract_and_the_sql(tmp_path: Path) -> N
         # pytest deletes this folder later.
         str(tmp_path),
         # The project to build.
-        str(ROOT),
+        str(source),
     ]
     # The output is kept for the message of a failure.
     done = subprocess.run(build, capture_output=True, text=True, check=False)

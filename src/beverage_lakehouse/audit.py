@@ -80,7 +80,7 @@ def _dimension_sql(name: str, key: str) -> str:
     # A repeated key would count a sale twice.
     repeated = f"(select count(*) - count(distinct {key}) from {name})"
     # Same three columns as in audit.sql.
-    detail = f"format('{{}} sales without a row, {{}} repeated keys', {orphans}, {repeated})"
+    detail = f"format('sales without a row: {{:,}}, repeated keys: {{:,}}', {orphans}, {repeated})"
     # Both numbers must be zero.
     return f"select '{name} is complete and unique', {orphans} = 0 and {repeated} = 0, {detail}"
 

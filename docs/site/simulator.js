@@ -135,7 +135,7 @@ if (typeof document !== "undefined") {
     // What this reader sees at this moment.
     const seen = (careful ? result.careful : result.direct)[moment];
     // The three lines of the report.
-    for (const id of ["fact", "summary", "june"]) find(id).textContent = money(seen[id]);
+    for (const name of ["fact", "summary", "june"]) find(`seen-${name}`).textContent = money(seen[name]);
     // Exactly one button is pressed.
     buttons.forEach((button, index) => button.setAttribute("aria-pressed", String(index === moment)));
     // A verdict and the reason for it.
