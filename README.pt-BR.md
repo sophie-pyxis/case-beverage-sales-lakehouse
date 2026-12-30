@@ -123,7 +123,7 @@ O código e os comentários estão em inglês; a página mostra a explicação d
 |---|---|
 | [Arquitetura](docs/pt-BR/architecture.md) | Visões por leitor, atributos de qualidade com evidência, o caminho para uma nuvem real |
 | [Decisões](docs/pt-BR/adr) | Contexto, escolha, opções recusadas e o sinal de que é hora de mudar |
-| [Guia de mentoria](docs/pt-BR/mentoring.md) | Perguntas para sênior, principal engineer e principal architect |
+| [Guia de mentoria](docs/pt-BR/mentoring.md) | Perguntas para sênior, principal engineer e principal architect, e as mesmas ideias em outros repositórios |
 | [Fontes](docs/pt-BR/references.md) | Artigos, teses, normas e documentação oficial, cada uma aberta |
 
 <!-- portfolio:bottom -->

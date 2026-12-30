@@ -85,3 +85,20 @@ Read the README and play with the simulator first. Answer alone, in writing. The
 | Senior engineer | A correct solution, its tests, and how it fails |
 | Principal engineer | The refused option, what breaks at ten times the volume, and the cost |
 | Principal architect | Who owns the decision, when to revisit it, and what it forces on other teams |
+
+## The same idea in other repositories
+
+Read the two decisions side by side. The idea is the same, and the reasons are not.
+
+| Idea | Here | There |
+|---|---|---|
+| Readers move with one write | [0005](adr/0005-write-audit-publish.md) | [Azure references: a table log with a conditional write](https://github.com/sophie-pyxis/azure-architecture-reference/blob/main/docs/adr/0003-table-log-with-conditional-write.md) |
+| Every row has one counted destination | [0007](adr/0007-three-destinations.md) | [LoL line-ups: typed keys and counted refusals](https://github.com/sophie-pyxis/lol-win-prediction/blob/main/docs/adr/0004-typed-keys-and-counted-refusals.md) |
+| Stop, or continue with a mark | [0008](adr/0008-judge-batch-and-group.md) | [GRARED: refuse the impossible, warn about the unlikely](https://github.com/sophie-pyxis/IAG_USP-GRARED-v2/blob/main/docs/adr/0004-refuse-or-warn.md) |
+| What an emulator does not prove | [0009](adr/0009-emulators-only.md) | [Credit score: the laptop and the cloud run the same rules](https://github.com/sophie-pyxis/case-ml-scoring-api/blob/main/docs/adr/0005-rules-apart-from-adapters.md) |
+
+**Compare.** This case stops a release for one bad group, and GRARED warns about an unlikely value and goes on. What is different about the reader of each result?
+
+Which level would each decision have in your company, and who would approve it? The [decision guide](https://github.com/sophie-pyxis/adr_hub/blob/main/docs/decision-guide.md) of ADR Hub helps you to answer.
+
+The free course [Sopa Architecture Formation](https://sophie-pyxis.github.io/sopa-architecture-formation/#casos) lists the lessons that use this repository.

@@ -121,7 +121,7 @@ The total of release 1 is the same as the one version 1 computed with Spark, to 
 |---|---|
 | [Architecture](docs/architecture.md) | Views by reader, quality attributes with evidence, the way to a real cloud |
 | [Decisions](docs/adr) | Context, choice, refused options, and the sign that it is time to change |
-| [Mentoring guide](docs/mentoring.md) | Questions for a senior, a principal engineer and a principal architect |
+| [Mentoring guide](docs/mentoring.md) | Questions for a senior, a principal engineer and a principal architect, and the same ideas in other repositories |
 | [Sources](docs/references.md) | Papers, theses, standards and official documentation, each one opened |
 
 <!-- portfolio:bottom -->

@@ -85,3 +85,20 @@ Leia o README e brinque com o simulador primeiro. Responda por conta própria, p
 | Engenharia sênior | Uma solução correta, seus testes e como ela falha |
 | Principal engineer | A opção recusada, o que quebra com dez vezes o volume, e o custo |
 | Principal architect | Quem é dono da decisão, quando revê-la, e o que ela impõe a outros times |
+
+## A mesma ideia em outros repositórios
+
+Leia as duas decisões lado a lado. A ideia é a mesma, e os motivos não.
+
+| Ideia | Aqui | Lá |
+|---|---|---|
+| Os leitores mudam com uma só gravação | [0005](adr/0005-write-audit-publish.md) | [Referências Azure: um log de tabela com gravação condicional](https://github.com/sophie-pyxis/azure-architecture-reference/blob/main/docs/pt-BR/adr/0003-table-log-with-conditional-write.md) |
+| Cada linha tem um destino contado | [0007](adr/0007-three-destinations.md) | [Escalações de LoL: chaves com tipo e recusas contadas](https://github.com/sophie-pyxis/lol-win-prediction/blob/main/docs/pt-BR/adr/0004-typed-keys-and-counted-refusals.md) |
+| Parar, ou seguir com uma marca | [0008](adr/0008-judge-batch-and-group.md) | [GRARED: recusar o impossível, avisar sobre o improvável](https://github.com/sophie-pyxis/IAG_USP-GRARED-v2/blob/main/docs/pt-BR/adr/0004-refuse-or-warn.md) |
+| O que um emulador não prova | [0009](adr/0009-emulators-only.md) | [Escore de crédito: o notebook e a nuvem rodam as mesmas regras](https://github.com/sophie-pyxis/case-ml-scoring-api/blob/main/docs/pt-BR/adr/0005-rules-apart-from-adapters.md) |
+
+**Compare.** Este caso para uma publicação por causa de um grupo ruim, e o GRARED avisa sobre um valor improvável e continua. O que há de diferente em quem lê cada resultado?
+
+Que nível cada decisão teria na sua empresa, e quem aprovaria? O [guia de decisão](https://github.com/sophie-pyxis/adr_hub/blob/main/docs/pt-BR/decision-guide.md) do ADR Hub ajuda a responder.
+
+O curso gratuito [Sopa Architecture Formation](https://sophie-pyxis.github.io/sopa-architecture-formation/pt/#casos) mostra as aulas que usam este repositório.
