@@ -7,10 +7,12 @@
 Um lakehouse pequeno em que o leitor vê uma carga inteira e conferida, ou a anterior. Nunca algo no meio do caminho.
 
 <!-- portfolio:top -->
-[![Página interativa](https://img.shields.io/badge/P%C3%A1gina%20interativa-14181b?style=for-the-badge&logo=html5&logoColor=b8f5d0)](https://sophie-pyxis.github.io/case-beverage-sales-lakehouse/pt/)
-[![In English](https://img.shields.io/badge/In%20English-14181b?style=for-the-badge&logo=googletranslate&logoColor=8fd3ff)](https://sophie-pyxis.github.io/case-beverage-sales-lakehouse/)
-[![Testes](https://img.shields.io/github/actions/workflow/status/sophie-pyxis/case-beverage-sales-lakehouse/ci.yml?branch=main&style=for-the-badge&label=testes&labelColor=14181b)](https://github.com/sophie-pyxis/case-beverage-sales-lakehouse/actions/workflows/ci.yml)
-[![Licença MIT](https://img.shields.io/badge/Licen%C3%A7a%20MIT-14181b?style=for-the-badge)](LICENSE)
+[![Página interativa](https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/house/pagina-interativa.svg)](https://sophie-pyxis.github.io/case-beverage-sales-lakehouse/pt/)
+[![In English](https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/house/in-english.svg)](https://sophie-pyxis.github.io/case-beverage-sales-lakehouse/)
+[![Testes](https://img.shields.io/github/actions/workflow/status/sophie-pyxis/case-beverage-sales-lakehouse/ci.yml?branch=main&style=for-the-badge&label=testes&labelColor=0b0a09)](https://github.com/sophie-pyxis/case-beverage-sales-lakehouse/actions/workflows/ci.yml)
+[![Licença MIT](https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/house/licenca-mit.svg)](LICENSE)
+
+<img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/house/divider.svg" width="100%" alt="">
 <!-- /portfolio:top -->
 
 > **Estudo de caso para mentoria.** Inspirado em desafios de contratação que fiz e em processos seletivos que conduzi, no setor de bebidas. Reescrito do zero com dados sintéticos e sem vínculo com nenhuma empresa. Tenho mais de 12 anos na área de dados, incluindo pesquisa, e já liderei e contratei times de dados.
@@ -127,6 +129,8 @@ O código e os comentários estão em inglês; a página mostra a explicação d
 | [Fontes](docs/pt-BR/references.md) | Artigos, teses, normas e documentação oficial, cada uma aberta |
 
 <!-- portfolio:bottom -->
+<img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/house/divider.svg" width="100%" alt="">
+
 ## Mais deste portfólio
 
 <table><tr>

@@ -69,7 +69,7 @@ def _landscape(figure: Figure) -> None:
         # The warm part is low and thin.
         '<stop offset=".45" stop-color="#2b2350"/><stop offset=".62" stop-color="#7c3f58"/>'
         # The ground swallows the light.
-        '<stop offset=".7" stop-color="#1b1c2e"/><stop offset="1" stop-color="#0b0d0e"/></linearGradient>'
+        '<stop offset=".7" stop-color="#1b1c2e"/><stop offset="1" stop-color="#0b0a09"/></linearGradient>'
         # Water repeats the sky, darker.
         '<linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e08e6d"/>'
         # Deep water is almost black.
